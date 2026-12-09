@@ -1,4 +1,5 @@
 import streamlit as st
+import pandas as pd
 import random
 import io
 import os
@@ -12,21 +13,38 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.lib.utils import simpleSplit
 
-st.set_page_config(page_title="Inkognitó – Talk & Game Show", page_icon="🎭", layout="centered")
+st.set_page_config(page_title="Inkognitó – Családi Talk & Game Show", page_icon="🎭", layout="centered")
 
-# --- TARTALÉK KÁRTYÁK (HA MÉG NINCS FELTÖLTVE A KARTYAK.CSV) ---
 FALLBACK_CARDS = [
-    {"tipus": "szerep", "kategoria": "Altalanos", "szoveg": "Titkos lottónyertes, aki mindenáron szegénynek akar tűnni"},
-    {"tipus": "szerep", "kategoria": "Altalanos", "szoveg": "Időutazó a 18. századból, aki próbál modernnek látszani"},
-    {"tipus": "szerep", "kategoria": "Altalanos", "szoveg": "Hivatásos összeesküvés-elmélet gyártó (minden mögött a gyíkembereket látja)"},
-    {"tipus": "szerep", "kategoria": "Altalanos", "szoveg": "Túlzóan pozitív életmód-tanácsadó, aki minden tragédiában a jót keresi"},
-    {"tipus": "tema", "kategoria": "Altalanos", "szoveg": "Mi volt életed legkínosabb első randija, és hogyan menekültél el?"},
-    {"tipus": "tema", "kategoria": "Altalanos", "szoveg": "Ha holnap reggel te lennél az ország miniszterelnöke, mi lenne az első 3 törvényed?"},
-    {"tipus": "csavar", "kategoria": "Altalanos", "szoveg": "Mostantól minden mondatodban szerepelnie kell egy állat nevének!"},
-    {"tipus": "csavar", "kategoria": "Altalanos", "szoveg": "Minden válaszodat egy kérdéssel kell kezdened!"}
+    {"tipus": "szerep", "kategoria": "Csaladi_Humor", "szoveg": "Kétbalkezes bűvész, akinek minden trükkje balul sül el, de úgy tesz, mintha így tervezte volna"},
+    {"tipus": "szerep", "kategoria": "Csaladi_Humor", "szoveg": "Időutazó a kőkorszakból, aki próbál modern embernek látszani, de minden kütyütől megijed"},
+    {"tipus": "szerep", "kategoria": "Csaladi_Humor", "szoveg": "Titkos szuperhős, aki megpróbálja eltitkolni a szupererejét, de néha véletlenül elszólja magát"},
+    {"tipus": "szerep", "kategoria": "Csaladi_Humor", "szoveg": "Félénk szellem, aki megpróbál ijesztő lenni, de valójában mindentől megriad"},
+    {"tipus": "szerep", "kategoria": "Csaladi_Humor", "szoveg": "Királyi fenség egy mesebeli országból, aki nem érti, miért nem hajol meg előtte senki"},
+    {"tipus": "szerep", "kategoria": "Csaladi_Humor", "szoveg": "Ufó-kutató, aki meg van győződve róla, hogy a szobában mindenki földönkívüli álruhában"},
+    {"tipus": "tema", "kategoria": "Csaladi_Humor", "szoveg": "Hogyan élnél túl egy lakatlan szigeten csak azokkal a tárgyakkal, amik most a zsebedben vannak?"},
+    {"tipus": "tema", "kategoria": "Csaladi_Humor", "szoveg": "Ha holnap reggel te lennél az ország királya/királynője, mi lenne az első 3 vicces törvényed?"},
+    {"tipus": "tema", "kategoria": "Csaladi_Humor", "szoveg": "Milyen szupererőt választanál, ha csak egy teljesen haszontalan képességet kaphatnál?"},
+    {"tipus": "csavar", "kategoria": "Beugro", "szoveg": "Mostantól minden mondatodban szerepelnie kell egy állat nevének!"},
+    {"tipus": "csavar", "kategoria": "Beugro", "szoveg": "Minden válaszodat egy kérdéssel kell kezdened!"},
+    {"tipus": "csavar", "kategoria": "Beugro", "szoveg": "Mostantól mindenki csak suttogva beszélhet, mintha titkos küldetésen lennétek!"}
 ]
 
-# --- CSV ADATBANK BEOLVASÁSA ---
+DEFAULT_RAPID_QUESTIONS = [
+    "VILLÁMKÉRDÉS: Mit rendelsz egy puccos étteremben? (Csak 1 mondat!)",
+    "VILLÁMKÉRDÉS: Mi az a tárgy, ami nélkül ki sem lépsz az ajtón reggel?",
+    "VILLÁMKÉRDÉS: Ha csak egyetlen állatot tarthatnál otthon a szobádban, mi lenne az?",
+    "VILLÁMKÉRDÉS: Mi a legfurcsább étel, amit valaha ettél vagy főztél?",
+    "VILLÁMKÉRDÉS: Mire költenél el azonnal egy láda aranyat 5 perc alatt?",
+    "VILLÁMKÉRDÉS: Mi a titkos szuperképességed, amiről senki sem tud?",
+    "VILLÁMKÉRDÉS: Milyen nevet adnál egy újonnan felfedezett bolygónak?",
+    "VILLÁMKÉRDÉS: Mit csinálsz, ha szembejön veled egy beszélő pingvin az utcán?",
+    "VILLÁMKÉRDÉS: Mi volt a legviccesebb ajándék, amit valaha kaptál?",
+    "VILLÁMKÉRDÉS: Ha holnap egy varázspálcára ébrednél, mit varázsolnál először?",
+    "VILLÁMKÉRDÉS: Mi az a hang vagy zaj, amitől azonnal frászt kapsz?",
+    "VILLÁMKÉRDÉS: Melyik mesehőssel cserélnél életet egyetlen napra?"
+]
+
 def load_card_database(csv_path="kartyak.csv"):
     cards = []
     if os.path.exists(csv_path):
@@ -36,12 +54,11 @@ def load_card_database(csv_path="kartyak.csv"):
                 if row.get("tipus") and row.get("szoveg"):
                     cards.append({
                         "tipus": row["tipus"].strip().lower(),
-                        "kategoria": row.get("kategoria", "Altalanos").strip(),
+                        "kategoria": row.get("kategoria", "Csaladi_Humor").strip(),
                         "szoveg": row["szoveg"].strip()
                     })
     return cards if cards else FALLBACK_CARDS
 
-# --- PDF GENERÁLÓ FÜGGVÉNY ---
 def ensure_unicode_font():
     font_path = "DejaVuSans.ttf"
     if not os.path.exists(font_path):
@@ -50,7 +67,7 @@ def ensure_unicode_font():
     if "DejaVuSans" not in pdfmetrics.getRegisteredFontNames():
         pdfmetrics.registerFont(TTFont("DejaVuSans", font_path))
 
-def generate_cards_pdf(roles, topics, twists):
+def generate_cards_pdf(roles, topics, twists, rapids):
     ensure_unicode_font()
     buffer = io.BytesIO()
     c = canvas.Canvas(buffer, pagesize=A4)
@@ -65,7 +82,8 @@ def generate_cards_pdf(roles, topics, twists):
     all_cards = (
         [("SZEREPKÁRTYA", r, "#6A1B9A", "#F3E5F5") for r in roles] +
         [("TÉMAKÁRTYA", t, "#1565C0", "#E3F2FD") for t in topics] +
-        [("CSAVARKÁRTYA", w, "#E65100", "#FFF3E0") for w in twists]
+        [("CSAVARKÁRTYA", w, "#E65100", "#FFF3E0") for w in twists] +
+        [("VILLÁMKÁRTYA", q.replace("VILLÁMKÉRDÉS: ", ""), "#2E7D32", "#E8F5E9") for q in rapids]
     )
 
     for idx, (category, text, border_hex, bg_hex) in enumerate(all_cards):
@@ -75,7 +93,6 @@ def generate_cards_pdf(roles, topics, twists):
 
         col = pos_in_page % cols
         row = pos_in_page // cols
-
         x = margin_x + col * card_w
         y = page_h - margin_y - (row + 1) * card_h
 
@@ -111,191 +128,280 @@ def generate_cards_pdf(roles, topics, twists):
     buffer.seek(0)
     return buffer
 
-# --- SESSION STATE INICIALIZÁLÁS ---
-if "players" not in st.session_state:
-    st.session_state.players = ["Anna", "Bence", "Csilla", "Dávid", "Eszter"]
-if "scores" not in st.session_state:
-    st.session_state.scores = {}
-if "round_num" not in st.session_state:
-    st.session_state.round_num = 1
-if "phase" not in st.session_state:
-    st.session_state.phase = "setup"
-if "assignments" not in st.session_state:
-    st.session_state.assignments = {}
-if "host" not in st.session_state:
-    st.session_state.host = ""
-if "reveal_index" not in st.session_state:
-    st.session_state.reveal_index = 0
-if "show_secret" not in st.session_state:
-    st.session_state.show_secret = False
-if "current_topic" not in st.session_state:
-    st.session_state.current_topic = ""
-if "current_twist" not in st.session_state:
-    st.session_state.current_twist = ""
+# --- SESSION STATE ---
+defaults = {
+    "players": ["Anna", "Bence", "Csilla", "Dávid"],
+    "scores": {},
+    "score_history": [],
+    "round_num": 1,
+    "max_rounds": 4,
+    "phase": "setup",
+    "assignments": {},
+    "decoy_roles": [],
+    "host": "",
+    "reveal_index": 0,
+    "show_secret": False,
+    "task_step": 1,
+    "current_topic": "",
+    "current_twist": "",
+    "current_rapid": "",
+    "voter_index": 0,
+    "votes": {},
+    "host_bonus_earned": False
+}
+for k, v in defaults.items():
+    if k not in st.session_state:
+        st.session_state[k] = v
 
-# --- ADATBANK BETÖLTÉSE ---
 db_cards = load_card_database("kartyak.csv")
 all_categories = sorted(list(set(c["kategoria"] for c in db_cards)))
 
-# --- OLDALSÁV: PAKLI VÁLASZTÁS, SZERKESZTÉS ÉS PDF LETÖLTÉS ---
 with st.sidebar:
     st.header("📚 Kártya Adatbank")
-    if os.path.exists("kartyak.csv"):
-        st.success(f"Betöltve: kartyak.csv ({len(db_cards)} kártya)")
-    else:
-        st.warning("A kartyak.csv még nincs feltöltve, alap pakli fut.")
-
-    selected_categories = st.multiselect(
-        "Melyik paklik legyenek játékban?",
-        options=all_categories,
-        default=all_categories
-    )
-
+    selected_categories = st.multiselect("Aktív paklik:", options=all_categories, default=all_categories)
     filtered_cards = [c for c in db_cards if c["kategoria"] in selected_categories]
+
     db_roles = [c["szoveg"] for c in filtered_cards if c["tipus"] == "szerep"]
     db_topics = [c["szoveg"] for c in filtered_cards if c["tipus"] == "tema"]
     db_twists = [c["szoveg"] for c in filtered_cards if c["tipus"] == "csavar"]
 
-    with st.expander("✏️ Kártyák megtekintése / bővítése"):
-        roles_text = st.text_area("Szerepkártyák:", "\n".join(db_roles), height=140)
-        topics_text = st.text_area("Témakártyák:", "\n".join(db_topics), height=120)
-        twists_text = st.text_area("Csavarkártyák:", "\n".join(db_twists), height=120)
+    with st.expander("✏️ Kártyák szerkesztése"):
+        roles_text = st.text_area("Szerepkártyák:", "\n".join(db_roles), height=120)
+        topics_text = st.text_area("Témakártyák:", "\n".join(db_topics), height=100)
+        twists_text = st.text_area("Csavarkártyák:", "\n".join(db_twists), height=100)
 
     roles_list = [r.strip() for r in roles_text.split("\n") if r.strip()]
     topics_list = [t.strip() for t in topics_text.split("\n") if t.strip()]
     twists_list = [w.strip() for w in twists_text.split("\n") if w.strip()]
 
-    st.caption(f"Aktív pakli: {len(roles_list)} szerep | {len(topics_list)} téma | {len(twists_list)} csavar")
-
     st.divider()
-    st.subheader("🖨️ Nyomdai / Otthoni PDF")
-    if st.button("📄 Kártyapakli PDF generálása", use_container_width=True):
-        pdf_bytes = generate_cards_pdf(roles_list, topics_list, twists_list)
-        st.download_button(
-            label="⬇️ PDF letöltése (A4, vágójelekkel)",
-            data=pdf_bytes,
-            file_name="inkognito_kartyak.pdf",
-            mime="application/pdf",
-            use_container_width=True
-        )
+    if st.button("📄 Teljes Kártyapakli PDF generálása", use_container_width=True):
+        pdf_bytes = generate_cards_pdf(roles_list, topics_list, twists_list, DEFAULT_RAPID_QUESTIONS)
+        st.download_button("⬇️ PDF letöltése (A4, 4 paklival)", data=pdf_bytes, file_name="inkognito_csaladi_kartyak.pdf", mime="application/pdf", use_container_width=True)
 
-    st.divider()
+def render_scoreboard():
     if st.session_state.scores:
-        st.subheader("🏆 Állás")
-        sorted_scores = sorted(st.session_state.scores.items(), key=lambda x: x[1], reverse=True)
-        for p, s in sorted_scores:
-            st.write(f"**{p}**: {s} pont")
+        with st.expander("📊 Pontozási táblázat és Szabályok", expanded=(st.session_state.phase in ["results", "gameover"])):
+            st.caption("🎭 Színész (részben kitalálva): **+3 pont** | 🕵️ Nyomozó: **+1 pont / találat** | 🎙️ Műsorvezető (valaki teljesen lebukott): **+2 bónuszpont**")
+            if st.session_state.score_history:
+                df = pd.DataFrame(st.session_state.score_history)
+                totals = {p: st.session_state.scores[p] for p in st.session_state.players}
+                totals["Kör"] = "ÖSSZESEN"
+                df = pd.concat([df, pd.DataFrame([totals])], ignore_index=True)
+                st.dataframe(df.set_index("Kör"), use_container_width=True)
+            else:
+                df_init = pd.DataFrame([{"Játékos": p, "Összes pont": s} for p, s in st.session_state.scores.items()])
+                st.dataframe(df_init.set_index("Játékos"), use_container_width=True)
 
-# --- FŐKÉPERNYŐ ---
-st.title("🎭 Inkognitó – Talk & Game Show")
+def start_new_round():
+    st.session_state.host = st.session_state.players[(st.session_state.round_num - 1) % len(st.session_state.players)]
+    actors = [p for p in st.session_state.players if p != st.session_state.host]
+    needed = min(len(actors) + 2, len(roles_list))
+    sampled = random.sample(roles_list, needed)
+    st.session_state.assignments = dict(zip(actors, sampled[:len(actors)]))
+    st.session_state.decoy_roles = sampled
+    random.shuffle(st.session_state.decoy_roles)
+    st.session_state.reveal_index = 0
+    st.session_state.show_secret = False
+    st.session_state.task_step = 1
+    st.session_state.current_topic = random.choice(topics_list) if topics_list else "Szabad beszélgetés!"
+    st.session_state.current_twist = ""
+    st.session_state.current_rapid = random.choice(DEFAULT_RAPID_QUESTIONS)
+    st.session_state.voter_index = 0
+    st.session_state.votes = {}
+    st.session_state.host_bonus_earned = False
+    st.session_state.phase = "reveal"
 
+st.title("🎭 Inkognitó – Családi Talk & Game Show")
+if st.session_state.phase != "setup":
+    render_scoreboard()
+
+# 1. BEÁLLÍTÁSOK ÉS KÖRLIMIT
 if st.session_state.phase == "setup":
-    st.subheader("1. Játékosok megadása (min. 4 fő)")
-    new_player = st.text_input("Új játékos neve:", placeholder="Pl. Gábor")
-    col1, col2 = st.columns([1, 2])
-    with col1:
+    st.subheader("1. Játékosok (4–8 fő) és Körlimit")
+    new_player = st.text_input("Új játékos neve:", placeholder="Pl. Bence")
+    c1, c2 = st.columns([1, 2])
+    with c1:
         if st.button("➕ Hozzáadás") and new_player.strip():
             if new_player.strip() not in st.session_state.players:
                 st.session_state.players.append(new_player.strip())
                 st.rerun()
-    with col2:
+    with c2:
         if st.button("🗑️ Lista törlése"):
             st.session_state.players = []
             st.rerun()
 
-    st.write("**Jelenlegi játékosok:**", ", ".join(st.session_state.players) if st.session_state.players else "Nincs még játékos")
+    st.write("**Játékosok:**", ", ".join(st.session_state.players))
 
     if len(st.session_state.players) >= 4:
-        if len(roles_list) < len(st.session_state.players) - 1:
-            st.error("Nincs elég szerepkártya a kiválasztott pakliban ennyi játékoshoz! Válassz ki több kategóriát.")
+        st.session_state.max_rounds = st.slider(
+            "Hány körös legyen a játék? (Ajánlott: mindenki 1x műsorvezető)",
+            min_value=2, max_value=10, value=len(st.session_state.players)
+        )
+        if len(roles_list) < len(st.session_state.players) + 1:
+            st.error("Túl kevés szerepkártya van az aktív pakliban! Pipálj be több paklit az oldalsávon.")
         elif st.button("🚀 Játék indítása", type="primary", use_container_width=True):
-            for p in st.session_state.players:
-                st.session_state.scores.setdefault(p, 0)
-            st.session_state.host = st.session_state.players[(st.session_state.round_num - 1) % len(st.session_state.players)]
-            actors = [p for p in st.session_state.players if p != st.session_state.host]
-            chosen_roles = random.sample(roles_list, len(actors))
-            st.session_state.assignments = dict(zip(actors, chosen_roles))
-            st.session_state.reveal_index = 0
-            st.session_state.show_secret = False
-            st.session_state.current_topic = random.choice(topics_list) if topics_list else "Szabad beszélgetés!"
-            st.session_state.current_twist = ""
-            st.session_state.phase = "reveal"
+            st.session_state.scores = {p: 0 for p in st.session_state.players}
+            st.session_state.score_history = []
+            st.session_state.round_num = 1
+            start_new_round()
             st.rerun()
     else:
-        st.warning("Legalább 4 játékos szükséges a kezdéshez!")
+        st.warning("Legalább 4 játékos szükséges!")
 
+# 2. TITKOS SZEREPEK KIOSZTÁSA
 elif st.session_state.phase == "reveal":
     actors = list(st.session_state.assignments.keys())
-    st.info(f"🎙️ **A {st.session_state.round_num}. kör műsorvezetője:** {st.session_state.host}")
+    st.info(f"🎙️ **{st.session_state.round_num} / {st.session_state.max_rounds}. kör** | Műsorvezető: **{st.session_state.host}**")
 
     if st.session_state.reveal_index < len(actors):
         current_actor = actors[st.session_state.reveal_index]
-        st.subheader(f"Add át az eszközt neki: **{current_actor}**")
-        st.write("Győződj meg róla, hogy senki más nem nézi a képernyőt!")
-
+        st.subheader(f"Add át a telefont/gépet neki: **{current_actor}**")
         if not st.session_state.show_secret:
-            if st.button("👀 Szerepem megtekintése", type="primary", use_container_width=True):
+            if st.button("👀 Titkos szerepem megtekintése", type="primary", use_container_width=True):
                 st.session_state.show_secret = True
                 st.rerun()
         else:
-            st.success(f"🎭 **A te titkos szereped:**\n\n### {st.session_state.assignments[current_actor]}")
+            st.success(f"🎭 **A te titkos karaktered:**\n\n### {st.session_state.assignments[current_actor]}")
             if st.button("🙈 Megjegyeztem, elrejtés és továbbadás", use_container_width=True):
                 st.session_state.show_secret = False
                 st.session_state.reveal_index += 1
                 st.rerun()
     else:
         st.success("✅ Minden színész megkapta a titkos szerepét!")
-        if st.button("🎬 A Talk Show indítása!", type="primary", use_container_width=True):
+        if st.button("🎬 1. Feladat indítása", type="primary", use_container_width=True):
             st.session_state.phase = "play"
             st.rerun()
 
+# 3. SZÍNHÁZI FELADATOK (3 ELTÉRŐ MŰFAJÚ FELADAT)
 elif st.session_state.phase == "play":
-    st.subheader(f"🎙️ Műsorvezető: {st.session_state.host} | {st.session_state.round_num}. kör")
+    st.subheader(f"🎙️ Műsorvezető: {st.session_state.host} | {st.session_state.round_num}/{st.session_state.max_rounds}. kör")
 
-    st.markdown("### 💬 Beszélgetési téma:")
-    st.info(f"#### {st.session_state.current_topic}")
-    if st.button("🔄 Másik témakártya húzása") and topics_list:
-        st.session_state.current_topic = random.choice(topics_list)
-        st.rerun()
+    if st.session_state.task_step == 1:
+        st.markdown("### 1/3. feladat: Sztorizás (Témakártya)")
+        st.caption("Minden színész meséljen egy rövid történetet vagy véleményt a karakteréből kiindulva.")
+        st.info(f"#### {st.session_state.current_topic}")
+        if st.button("🔄 Másik téma") and topics_list:
+            st.session_state.current_topic = random.choice(topics_list)
+            st.rerun()
+        if st.button("➡️ Tovább a 2. feladathoz (Csavar)", type="primary", use_container_width=True):
+            st.session_state.task_step = 2
+            st.session_state.current_twist = random.choice(twists_list) if twists_list else ""
+            st.rerun()
 
-    st.divider()
-    st.markdown("### ⚡ Műsorvezetői csavarok:")
-    if st.session_state.current_twist:
-        st.warning(f"#### ⚡ CSAVAR: {st.session_state.current_twist}")
-    if st.button("🎲 Csavarkártya bedobása!", type="primary") and twists_list:
-        st.session_state.current_twist = random.choice(twists_list)
-        st.rerun()
+    elif st.session_state.task_step == 2:
+        st.markdown("### 2/3. feladat: Kényszerhelyzet (Beugró Csavar)")
+        st.caption("A műsorvezető új szabályt hoz! Folytassátok a beszélgetést ezzel a vicces nehezítéssel.")
+        st.warning(f"#### ⚡ {st.session_state.current_twist}")
+        if st.button("🎲 Új csavar húzása") and twists_list:
+            st.session_state.current_twist = random.choice(twists_list)
+            st.rerun()
+        if st.button("➡️ Tovább a 3. feladathoz (Gyorsvillám)", type="primary", use_container_width=True):
+            st.session_state.task_step = 3
+            st.session_state.current_rapid = random.choice(DEFAULT_RAPID_QUESTIONS)
+            st.rerun()
 
-    st.divider()
-    if st.button("🛑 Kör lezárása és Leleplezés", use_container_width=True):
-        st.session_state.phase = "scoring"
-        st.rerun()
+    elif st.session_state.task_step == 3:
+        st.markdown("### 3/3. feladat: Gyorsvillám (Asszociáció)")
+        st.caption("Nincs idő gondolkodni! Mindenki azonnal, 1 mondatban válaszoljon a karakteréből.")
+        st.success(f"#### ⚡ {st.session_state.current_rapid}")
+        if st.button("🔄 Új villámkérdés"):
+            st.session_state.current_rapid = random.choice(DEFAULT_RAPID_QUESTIONS)
+            st.rerun()
+        if st.button("🗳️ Kör lezárása és Dixit-szavazás indítása", type="primary", use_container_width=True):
+            st.session_state.voter_index = 0
+            st.session_state.votes = {}
+            st.session_state.phase = "vote"
+            st.rerun()
+# 4. DIXIT-STÍLUSÚ TITKOS SZAVAZÁS
+elif st.session_state.phase == "vote":
+    st.subheader("🗳️ Dixit-stílusú Titkos Szavazás")
+    voters = st.session_state.players
+    actors = list(st.session_state.assignments.keys())
 
-elif st.session_state.phase == "scoring":
-    st.subheader("🕵️ Leleplezés és Pontozás")
-    st.write("Tippeljétek meg, ki kicsoda volt, majd fedjétek fel a szerepeket!")
+    if st.session_state.voter_index < len(voters):
+        current_voter = voters[st.session_state.voter_index]
+        st.info(f"Most szavaz: **{current_voter}** (Add át neki az eszközt!)")
 
-    with st.expander("🎭 Kattints ide a titkos szerepek felfedéséhez!"):
-        for actor, role in st.session_state.assignments.items():
-            st.write(f"- **{actor}**: {role}")
+        with st.form(key=f"vote_form_{current_voter}"):
+            player_guesses = {}
+            for actor in actors:
+                if actor == current_voter:
+                    st.write(f"🎭 **{actor} (Te magad):** Saját karaktered")
+                else:
+                    player_guesses[actor] = st.selectbox(
+                        f"Szerinted ki volt **{actor}**?",
+                        options=st.session_state.decoy_roles,
+                        key=f"guess_{current_voter}_{actor}"
+                    )
+            if st.form_submit_button("✅ Szavazat leadása és Továbbadás", type="primary", use_container_width=True):
+                st.session_state.votes[current_voter] = player_guesses
+                st.session_state.voter_index += 1
+                st.rerun()
+    else:
+        st.success("✅ Mindenki leadta a titkos szavazatát!")
+        if st.button("🎉 Eredmények felfedése és Pontozás!", type="primary", use_container_width=True):
+            round_gain = {p: 0 for p in st.session_state.players}
+            someone_completely_exposed = False
 
-    st.markdown("### Pontok kiosztása ebben a körben:")
-    st.caption("Tipp: +2 pont annak, akit néhányan kitaláltak (de nem mindenki), +1 pont minden eltalált szerepért!")
-    round_points = {}
-    for p in st.session_state.players:
-        round_points[p] = st.number_input(f"{p} pontjai ebben a körben:", min_value=0, max_value=10, value=0, key=f"pts_{p}")
+            for actor, true_role in st.session_state.assignments.items():
+                correct_guessers = []
+                for voter, guesses in st.session_state.votes.items():
+                    if voter != actor and guesses.get(actor) == true_role:
+                        correct_guessers.append(voter)
+                        round_gain[voter] += 1
 
-    if st.button("💾 Pontok mentése és Következő kör", type="primary", use_container_width=True):
-        for p, pts in round_points.items():
-            st.session_state.scores[p] += pts
-        st.session_state.round_num += 1
-        st.session_state.host = st.session_state.players[(st.session_state.round_num - 1) % len(st.session_state.players)]
-        actors = [p for p in st.session_state.players if p != st.session_state.host]
-        chosen_roles = random.sample(roles_list, len(actors))
-        st.session_state.assignments = dict(zip(actors, chosen_roles))
-        st.session_state.reveal_index = 0
-        st.session_state.show_secret = False
-        st.session_state.current_topic = random.choice(topics_list) if topics_list else "Szabad beszélgetés!"
-        st.session_state.current_twist = ""
-        st.session_state.phase = "reveal"
+                total_other_voters = len(st.session_state.players) - 1
+                if 0 < len(correct_guessers) < total_other_voters:
+                    round_gain[actor] += 3
+                elif len(correct_guessers) == total_other_voters:
+                    someone_completely_exposed = True
+
+            if someone_completely_exposed:
+                round_gain[st.session_state.host] += 2
+                st.session_state.host_bonus_earned = True
+
+            st.session_state.last_round_gain = round_gain
+            history_row = {"Kör": f"{st.session_state.round_num}. kör ({st.session_state.host})"}
+            for p, pts in round_gain.items():
+                st.session_state.scores[p] += pts
+                history_row[p] = f"+{pts}"
+            st.session_state.score_history.append(history_row)
+            st.session_state.phase = "results"
+            st.rerun()
+
+# 5. KÖR VÉGI EREDMÉNYEK
+elif st.session_state.phase == "results":
+    st.subheader(f"🎭 {st.session_state.round_num}. kör leleplezése")
+    for actor, true_role in st.session_state.assignments.items():
+        st.write(f"- **{actor}** titkos szerepe: *{true_role}*")
+
+    if st.session_state.host_bonus_earned:
+        st.success(f"🎙️ **Műsorvezetői bónusz!** {st.session_state.host} lebuktatott legalább egy színészt, így **+2 bónuszpontot** kapott!")
+    else:
+        st.info(f"🎙️ {st.session_state.host} most nem kapott lebuktatási bónuszt (senkit sem talált el mindenki).")
+
+    if st.session_state.round_num < st.session_state.max_rounds:
+        if st.button("➡️ Következő kör indítása", type="primary", use_container_width=True):
+            st.session_state.round_num += 1
+            start_new_round()
+            st.rerun()
+    else:
+        if st.button("🏆 Végeredmény megtekintése", type="primary", use_container_width=True):
+            st.session_state.phase = "gameover"
+            st.rerun()
+
+# 6. VÉGEREDMÉNY
+elif st.session_state.phase == "gameover":
+    st.balloons()
+    st.header("🏆 Vége a játéknak! Íme a végeredmény:")
+    sorted_final = sorted(st.session_state.scores.items(), key=lambda x: x[1], reverse=True)
+    winner, top_score = sorted_final[0]
+    st.success(f"🥇 **A játék Mesterálarcosa: {winner} ({top_score} pont)!**")
+
+    if st.button("🔄 Új játék indítása", type="primary", use_container_width=True):
+        st.session_state.phase = "setup"
+        st.session_state.round_num = 1
+        st.session_state.scores = {}
+        st.session_state.score_history = []
         st.rerun()
