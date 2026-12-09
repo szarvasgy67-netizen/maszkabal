@@ -59,13 +59,28 @@ def load_card_database(csv_path="kartyak.csv"):
                     })
     return cards if cards else FALLBACK_CARDS
 
+import glob
+
 def ensure_unicode_font():
-    font_path = "DejaVuSans.ttf"
-    if not os.path.exists(font_path):
-        url = "https://github.com"
-        urllib.request.urlretrieve(url, font_path)
+    # 1. Törli a hibás, HTML-ként letöltött fájlt, ha ott maradt a szerveren
+    for bad_file in ["DejaVuSans.ttf", "DejaVuSans-Bold.ttf"]:
+        if os.path.exists(bad_file) and os.path.getsize(bad_file) < 100000:
+            os.remove(bad_file)
+
+    # 2. Megkeresi a rendszerben lévő igazi DejaVuSans betűtípust
+    reg_path = None
+    bold_path = None
+    for f in glob.glob("/usr/share/fonts/**/DejaVuSans*.ttf", recursive=True):
+        if f.endswith("DejaVuSans.ttf"):
+            reg_path = f
+        elif f.endswith("DejaVuSans-Bold.ttf"):
+            bold_path = f
+
     if "DejaVuSans" not in pdfmetrics.getRegisteredFontNames():
-        pdfmetrics.registerFont(TTFont("DejaVuSans", font_path))
+        pdfmetrics.registerFont(TTFont("DejaVuSans", reg_path))
+    if "DejaVuSans-Bold" not in pdfmetrics.getRegisteredFontNames():
+        pdfmetrics.registerFont(TTFont("DejaVuSans-Bold", bold_path if bold_path else reg_path))
+
 
 def generate_cards_pdf(roles, topics, twists, rapids):
     ensure_unicode_font()
