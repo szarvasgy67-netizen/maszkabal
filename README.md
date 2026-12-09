@@ -1,6 +1,6 @@
-# 🎭 Inkognitó – Családi Talk & Game Show
+# 🎭 Maszkabál – Családi Talk & Game Show
 
-Interaktív, családbarát improvizációs és blöffölős partijáték **Streamlitben**, amelyet az *Inkognitó – Talk and Game Show* és a *Beugró* színházi formátuma, valamint a *Dixit* szavazási mechanikája ihletett.
+Interaktív, családbarát improvizációs és szerepjátékos partijáték **Streamlitben**, amelyben mindenki egy titkos karakter bőrébe bújik, a többiek pedig ravasz kérdésekkel és váratlan kényszerhelyzetekkel próbálják leleplezni.
 
 Az alkalmazás egyszerre működik digitális társasjátékként (4–8 főre) és **nyomdakész PDF-generátorként**, amellyel a tesztelés után bármikor kinyomtathatók a fizikai kártyapaklik.
 
@@ -11,7 +11,7 @@ Az alkalmazás egyszerre működik digitális társasjátékként (4–8 főre) 
 A játék külső CSV-adatbankból dolgozik, amelyből az oldalsávon tetszőleges paklik kapcsolhatók be vagy ki:
 * **`Csaladi_Humor`**: Gyerekek és felnőttek számára is könnyen eljátszható, vicces karakterek és helyzetek.
 * **`Szinhazi_Teadelutan`**: Elegáns, ötórai tea hangulatú rejtélyes figurák.
-* **`Beugro`**: 12 klasszikus, improvizációs kényszerhelyzet (pl. *Váltóláz*, *Csak kérdéssel*, *Érzelmi hullámvasút*, *Ábécé-lánc*).
+* **`Kenyszerhelyzet`**: 12 klasszikus, improvizációs szabálycsavar (pl. *Váltóláz*, *Csak kérdéssel*, *Érzelmi hullámvasút*, *Ábécé-lánc*).
 * **`Halado_Ikertestver`**: Egymásra megtévesztésig hasonlító, becsapós szereppárok rutinosabb játékosoknak.
 * **`Rejto_Jeno`**: Tematikus kiegészítő csomag Piszkos Fred, Fülig Jimmy, Senki Alfonz és más Rejtő-figurák világával.
 
@@ -25,7 +25,7 @@ A játék külső CSV-adatbankból dolgozik, amelyből az oldalsávon tetszőleg
    * **1/3. Sztorizás (Témakártya):** Ismerkedés és történetmesélés a karakter stílusában.
    * **2/3. Kényszerhelyzet (Csavarkártya):** A műsorvezető váratlan viselkedési szabályt vezet be.
    * **3/3. Gyorsvillám (Asszociáció):** Pörgős, egymondatos reakciók időnyomás alatt.
-4. **Dixit-stílusú Titkos Szavazás:** A kör végén a valódi szerepek mellé **2 csali kártya** keveredik, és mindenki titokban megtippeli, ki kicsoda volt.
+4. **Titkos Leleplezés (Szavazás):** A kör végén a valódi szerepek mellé **2 csali kártya** keveredik, és mindenki titokban megtippeli, ki kicsoda volt.
 
 ### 🏆 Kiegyenlített Pontozás
 * **🎭 Színész (+3 pont):** Ha **legalább 1 játékos eltalálta** a karakterét, de **nem mindenki** (ha mindenki rájött vagy senki sem találta el, 0 pont jár).
@@ -48,14 +48,14 @@ A bal oldali sávban található **📄 Teljes Kártyapakli PDF generálása** g
 
 ```bash
 git clone https://github.com
-cd incognito
+cd maszkabal
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
 ### Fájlstruktúra
 ```text
-incognito/
+maszkabal/
 ├── app.py              # Fő Streamlit alkalmazás és PDF-generátor
 ├── kartyak.csv         # Bővíthető kártya-adatbank (pontosvesszővel tagolt UTF-8)
 ├── requirements.txt    # Szükséges Python csomagok (streamlit, reportlab, pandas)
