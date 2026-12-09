@@ -1,0 +1,34 @@
+tipus;kategoria;szoveg
+szerep;Szinhazi_Teadelutan;Előkelő angol arisztokrata, aki titokban teljesen eladósodott, és a teáskanalakat akarja ellopni
+szerep;Szinhazi_Teadelutan;Külföldi operaénekes, aki egy szót sem ért magyarul, csak bólogat és drámaian sóhajtozik
+szerep;Szinhazi_Teadelutan;Nyugdíjas magánnyomozó, aki mindenki másról jegyzeteket készít a fejében
+szerep;Szinhazi_Teadelutan;Világhírű séf, aki rosszul van az asztalon lévő süteményektől, de udvariasságból dicséri őket
+szerep;Szinhazi_Teadelutan;Álruházi tolvaj, aki épp most szabadult, és próbál úriemberként viselkedni
+szerep;Szinhazi_Teadelutan;Minden lében kanál pletykalap-újságíró, aki szaftos botrányt keres a társaságban
+szerep;Szinhazi_Teadelutan;Híres hipnotizőr, aki meg van győződve róla, hogy mindenkit irányít az asztalnál
+szerep;Szinhazi_Teadelutan;Idősödő dívaként viselkedő színésznő, aki minden történetet magára terel
+szerep;Altalanos;Titkos lottónyertes, aki mindenáron szegénynek akar tűnni
+szerep;Altalanos;Időutazó a 18. századból, aki próbál modernnek látszani
+szerep;Altalanos;Hivatásos összeesküvés-elmélet gyártó (minden mögött a gyíkembereket látja)
+szerep;Altalanos;Túlzóan pozitív életmód-tanácsadó, aki minden tragédiában a jót keresi
+szerep;Altalanos;Mindent jobban tudó nyugdíjas szomszéd, aki mindenbe beleköt
+szerep;Felnott_Buli;Ex-párkapcsolati guru, aki már hatszor vált el, de mindenkinek tanácsot osztogat
+szerep;Felnott_Buli;Bártender, aki titokban minden vendég legsötétebb titkát ismeri
+szerep;Felnott_Buli;Beépített adóellenőr, aki a társaság vagyoni helyzetét puhatolja ki
+tema;Szinhazi_Teadelutan;Milyen családi örökséget vagy titkot rejtegetsz a padláson, amiről senki sem tud?
+tema;Szinhazi_Teadelutan;Mi volt a legbotrányosabb esemény, amin valaha díszvendégként vettél részt?
+tema;Szinhazi_Teadelutan;Ha ma este eltűnne egy értékes ékszer ebből a szobából, kit gyanúsítanál először és miért?
+tema;Szinhazi_Teadelutan;Milyen álnéven jelentkeznél be egy luxusszállodába, ha menekülnöd kellene?
+tema;Altalanos;Mi volt életed legkínosabb első randija, és hogyan menekültél el?
+tema;Altalanos;Ha holnap reggel te lennél az ország miniszterelnöke, mi lenne az első 3 törvényed?
+tema;Altalanos;Hogyan élnél túl egy zombiapokalipszist csak azokkal a tárgyakkal, amik most a zsebedben vannak?
+tema;Felnott_Buli;Mi volt a legnagyobb hazugság, amivel valaha kivágtad magad egy helyzetből?
+tema;Felnott_Buli;Milyen abszurd okból szakítanál valakivel 5 év kapcsolat után?
+csavar;Szinhazi_Teadelutan;ZONGORA-JELZÉS: A műsorvezető tapsol egyet, és mindenki azonnal cseréljen helyet a mellette ülővel!
+csavar;Szinhazi_Teadelutan;ELSZÓLÁS: A következő válaszodban véletlenül ki kell ejtened egy olyan szót, ami elárulja a foglalkozásodat!
+csavar;Szinhazi_Teadelutan;PROVOKÁCIÓ: Vádold meg a szemben ülőt azzal, hogy hazudik az előző történetében!
+csavar;Altalanos;Mostantól minden mondatodban szerepelnie kell egy állat nevének!
+csavar;Altalanos;Beszélj úgy 1 percig, mintha egy drámai szappanopera főszereplője lennél!
+csavar;Altalanos;Minden válaszodat egy kérdéssel kell kezdened!
+csavar;Felnott_Buli;Válts át suttogásba, mintha lehallgatnának titeket!
+csavar;Felnott_Buli;Bármit mond a műsorvezető, lelkesen helyeselj rá, mintha az lenne a világ legjobb ötlete!
