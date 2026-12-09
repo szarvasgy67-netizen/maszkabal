@@ -61,25 +61,29 @@ def load_card_database(csv_path="kartyak.csv"):
 
 import glob
 
+import urllib.request
+
 def ensure_unicode_font():
-    # 1. Törli a hibás, HTML-ként letöltött fájlt, ha ott maradt a szerveren
+    # Hibás fájlok törlése
     for bad_file in ["DejaVuSans.ttf", "DejaVuSans-Bold.ttf"]:
         if os.path.exists(bad_file) and os.path.getsize(bad_file) < 100000:
             os.remove(bad_file)
 
-    # 2. Megkeresi a rendszerben lévő igazi DejaVuSans betűtípust
-    reg_path = None
-    bold_path = None
-    for f in glob.glob("/usr/share/fonts/**/DejaVuSans*.ttf", recursive=True):
-        if f.endswith("DejaVuSans.ttf"):
-            reg_path = f
-        elif f.endswith("DejaVuSans-Bold.ttf"):
-            bold_path = f
+    # Megbízható CDN linkek
+    fonts = {
+        "DejaVuSans.ttf": "https://jsdelivr.net",
+        "DejaVuSans-Bold.ttf": "https://jsdelivr.net"
+    }
+
+    for fname, url in fonts.items():
+        if not os.path.exists(fname):
+            urllib.request.urlretrieve(url, fname)
 
     if "DejaVuSans" not in pdfmetrics.getRegisteredFontNames():
-        pdfmetrics.registerFont(TTFont("DejaVuSans", reg_path))
+        pdfmetrics.registerFont(TTFont("DejaVuSans", "DejaVuSans.ttf"))
     if "DejaVuSans-Bold" not in pdfmetrics.getRegisteredFontNames():
-        pdfmetrics.registerFont(TTFont("DejaVuSans-Bold", bold_path if bold_path else reg_path))
+        pdfmetrics.registerFont(TTFont("DejaVuSans-Bold", "DejaVuSans-Bold.ttf"))
+
 
 
 def generate_cards_pdf(roles, topics, twists, rapids):
