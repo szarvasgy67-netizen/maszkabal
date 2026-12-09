@@ -26,6 +26,16 @@ szerep;Halado_Ikertestver;Hivatásos hazugságvizsgáló, aki minden apró rész
 szerep;Halado_Ikertestver;Kényszeres füllentő, aki még a saját nevéről és reggelijéről is kénytelen hazudni
 szerep;Halado_Ikertestver;Külföldi kém, aki tökéletesen beszél magyarul, de egyetlen magyar szólást sem ért
 szerep;Halado_Ikertestver;Amatőr színész, aki azt hiszi, ez az egész beszélgetés egy titkos válogató egy főszerepre
+szerep;Rejto_Jeno;Piszkos Fred, a Kapitány: Mindenbe belekötsz, pesszimistán morogsz, és mindenről eszedbe jut egy régi kikötői balhé
+szerep;Rejto_Jeno;Fülig Jimmy: Lelkes, de kétbalkezes matróz vagy, aki mindent félreért, és folyamatosan egy hajónaplóba jegyzetel
+szerep;Rejto_Jeno;Senki Alfonz: Flegma, zseniális szélhámos vagy, aki minden kínos helyzetből egy abszurd, de hihető hazugsággal vágja ki magát
+szerep;Rejto_Jeno;Tuskó Hopkins: Hatalmas erejű, de végtelenül jámbor légiós vagy, aki mindent szó szerint vesz és udvariasan bólogat
+szerep;Rejto_Jeno;Csülök: Álmodozó, romantikus lelkű világcsavargó vagy, aki minden történetet a szerelemre és a költészetre terel
+szerep;Rejto_Jeno;Wagner úr: Folyamatosan panaszkodó, örökké éhes és sértődött potyautas vagy, aki mindenért kártérítést követel
+szerep;Rejto_Jeno;Troppauer Hümér: Kőkemény öklű, de érzékeny lelkű költő vagy, aki minden válaszába belesző egy rímet vagy verssort
+szerep;Rejto_Jeno;Vanek úr: Csendes, udvarias hivatalnoknak tűnsz, aki váratlanul elképesztő kémtörténetekkel rukkol elő
+szerep;Rejto_Jeno;Potroh Félix: Örökké izzadó, mindentől megijedő vendéglős vagy, aki attól tart, hogy a többiek fizetés nélkül távoznak
+szerep;Rejto_Jeno;Gorilla (Buzgó Mócsing): Túlbuzgó, minden lében kanál nyomozó vagy, aki a legártatlanabb mondatban is összeesküvést sejt
 tema;Csaladi_Humor;Hogyan élnél túl egy lakatlan szigeten csak azokkal a tárgyakkal, amik most a zsebedben vannak?
 tema;Csaladi_Humor;Ha holnap reggel te lennél az ország királya/királynője, mi lenne az első 3 vicces törvényed?
 tema;Csaladi_Humor;Mi volt a legabszurdabb kifogás, amivel valaha kimagyaráztál egy késést?
@@ -40,32 +50,22 @@ tema;Halado_Ikertestver;Mennyit fizettél a legutóbbi nagyobb vásárlásodért
 tema;Halado_Ikertestver;Milyen szokásodról derülne ki azonnal, hogy kilóg a lóláb, ha egy hétig együtt laknánk?
 tema;Halado_Ikertestver;Mi az a hely vagy napszak, amit mindenáron elkerülsz, és miért?
 tema;Halado_Ikertestver;Ha most azonnal átvizsgálnák a táskádat vagy a zsebeidet, mit lenne a legnehezebb megmagyarázni?
-csavar;Beugro;VÁLTÓLÁZ: A műsorvezető bármikor tapsol egyet – ilyenkor az éppen beszélőnek azonnal az ellenkezőjét kell mondania annak, amit az előbb állított!
-csavar;Beugro;CSAK KÉRDÉSSEL: Minden egyes megszólalásodnak kérdő mondatnak kell lennie – aki kijelentő mondatot mond, kiesik ebből a körből!
-csavar;Beugro;ÉRZELMI HULLÁMVASÚT: A műsorvezető 15 másodpercenként bemond egy érzelmet (pl. rettegés, eufória, düh, zokogás), és azonnal abban a hangulatban kell folytatnod!
-csavar;Beugro;ÁBÉCÉ-LÁNC: A beszélgetésben minden új mondatnak az ábécé soron következő betűjével kell kezdődnie (A, B, C, D...)!
-csavar;Beugro;TÚLZÓ GESZTIKULÁLÁS: Egyik színésznek hátra kell tennie a kezét, és a mellette ülő dugja át a saját karjait a hóna alatt – ő gesztikulál helyette beszéd közben!
-csavar;Beugro;IDEGEN NYELVŰ SZINKRON: Az egyik színész halandzsa nyelven beszél, a mellette ülő pedig a saját karaktere stílusában „szinkrontolmácsolja” őt!
-csavar;Beugro;TILTOTT SZÓ: A műsorvezető kijelöl egy gyakori szót (pl. „én”, „nem”, „hogy”, „igen”) – aki kimondja, azonnal kap egy vicces büntetőfeladatot!
-csavar;Beugro;LASSÍTOTT FELVÉTEL: A műsorvezető „Lassítás!” felkiáltására mindenki extrém lassan mozog és mély, elnyújtott hangon beszél, amíg új jelet nem kap!
-csavar;Beugro;ÁLLATI ÖSZTÖN: Minden egyes mondatodba bele kell szőnöd egy állat nevét úgy, hogy az természetesnek tűnjön a sztoriban!
-csavar;Beugro;SZAPPANOPERA-DRÁMA: Bármilyen hétköznapi dolgot mond a másik, reagálj rá úgy, mintha most tudtad volna meg, hogy ő az eltitkolt ikertestvéred!
-csavar;Beugro;SUTTOGÓ ÖSSZEESKÜVÉS: Mostantól mindenki csak suttogva beszélhet, és úgy kell viselkednetek, mintha lehallgatnák a szobát!
-csavar;Beugro;KÖTELEZŐ BÓK: Minden válaszodat azzal kell kezdened, hogy megdicséred a tőled jobbra ülő játékos valamelyik ruhadarabját vagy frizuráját!
-szerep;Rejto_Jeno;Piszkos Fred, a Kapitány: Mindenbe belekötsz, pesszimistán morogsz, és mindenről eszedbe jut egy régi kikötői balhé
-szerep;Rejto_Jeno;Fülig Jimmy: Lelkes, de kétbalkezes matróz vagy, aki mindent félreért, és folyamatosan egy hajónaplóba jegyzetel
-szerep;Rejto_Jeno;Senki Alfonz: Flegma, zseniális szélhámos vagy, aki minden kínos helyzetből egy abszurd, de hihető hazugsággal vágja ki magát
-szerep;Rejto_Jeno;Tuskó Hopkins: Hatalmas erejű, de végtelenül jámbor légiós vagy, aki mindent szó szerint vesz és udvariasan bólogat
-szerep;Rejto_Jeno;Csülök: Álmodozó, romantikus lelkű világcsavargó vagy, aki minden történetet a szerelemre és a költészetre terel
-szerep;Rejto_Jeno;Wagner úr: Folyamatosan panaszkodó, örökké éhes és sértődött potyautas vagy, aki mindenért kártérítést követel
-szerep;Rejto_Jeno;Troppauer Hümér: Kőkemény öklű, de érzékeny lelkű költő vagy, aki minden válaszába belesző egy rímet vagy verssort
-szerep;Rejto_Jeno;Vanek úr: Csendes, udvarias hivatalnoknak tűnsz, aki váratlanul elképesztő kémtörténetekkel rukkol elő
-szerep;Rejto_Jeno;Potroh Félix: Örökké izzadó, mindentől megijedő vendéglős vagy, aki attól tart, hogy a többiek fizetés nélkül távoznak
-szerep;Rejto_Jeno;Gorilla (Buzgó Mócsing): Túlbuzgó, minden lében kanál nyomozó vagy, aki a legártatlanabb mondatban is összeesküvést sejt
 tema;Rejto_Jeno;Hogyan keveredtél bele egy olyan verekedésbe egy kikötői kocsmában, amit elvileg el akartál kerülni?
 tema;Rejto_Jeno;Mi volt a legabszurdabb áru, amit valaha elcseréltél a sivatag közepén egy tevén kívül?
 tema;Rejto_Jeno;Ha ma este eltűnne a hajó kapitányának aranyórája, hogyan bizonyítanád be, hogy nem te voltál?
 tema;Rejto_Jeno;Milyen álnevet és hamis útlevelet használnál, ha azonnal el kellene hagynod a kikötőt?
+csavar;Kenyszerhelyzet;VÁLTÓLÁZ: A műsorvezető bármikor tapsol egyet – ilyenkor az éppen beszélőnek azonnal az ellenkezőjét kell mondania annak, amit az előbb állított!
+csavar;Kenyszerhelyzet;CSAK KÉRDÉSSEL: Minden egyes megszólalásodnak kérdő mondatnak kell lennie – aki kijelentő mondatot mond, kiesik ebből a körből!
+csavar;Kenyszerhelyzet;ÉRZELMI HULLÁMVASÚT: A műsorvezető 15 másodpercenként bemond egy érzelmet (pl. rettegés, eufória, düh, zokogás), és azonnal abban a hangulatban kell folytatnod!
+csavar;Kenyszerhelyzet;ÁBÉCÉ-LÁNC: A beszélgetésben minden új mondatnak az ábécé soron következő betűjével kell kezdődnie (A, B, C, D...)!
+csavar;Kenyszerhelyzet;TÚLZÓ GESZTIKULÁLÁS: Egyik színésznek hátra kell tennie a kezét, és a mellette ülő dugja át a saját karjait a hóna alatt – ő gesztikulál helyette beszéd közben!
+csavar;Kenyszerhelyzet;IDEGEN NYELVŰ SZINKRON: Az egyik színész halandzsa nyelven beszél, a mellette ülő pedig a saját karaktere stílusában „szinkrontolmácsolja” őt!
+csavar;Kenyszerhelyzet;TILTOTT SZÓ: A műsorvezető kijelöl egy gyakori szót (pl. „én”, „nem”, „hogy”, „igen”) – aki kimondja, azonnal kap egy vicces büntetőfeladatot!
+csavar;Kenyszerhelyzet;LASSÍTOTT FELVÉTEL: A műsorvezető „Lassítás!” felkiáltására mindenki extrém lassan mozog és mély, elnyújtott hangon beszél, amíg új jelet nem kap!
+csavar;Kenyszerhelyzet;ÁLLATI ÖSZTÖN: Minden egyes mondatodba bele kell szőnöd egy állat nevét úgy, hogy az természetesnek tűnjön a sztoriban!
+csavar;Kenyszerhelyzet;SZAPPANOPERA-DRÁMA: Bármilyen hétköznapi dolgot mond a másik, reagálj rá úgy, mintha most tudtad volna meg, hogy ő az eltitkolt ikertestvéred!
+csavar;Kenyszerhelyzet;SUTTOGÓ ÖSSZEESKÜVÉS: Mostantól mindenki csak suttogva beszélhet, és úgy kell viselkednetek, mintha lehallgatnák a szobát!
+csavar;Kenyszerhelyzet;KÖTELEZŐ BÓK: Minden válaszodat azzal kell kezdened, hogy megdicséred a tőled jobbra ülő játékos valamelyik ruhadarabját vagy frizuráját!
 csavar;Rejto_Jeno;KIKÖTŐI ALIBI: Minden válaszodat azzal kell kezdened, hogy „Én ott sem voltam, amikor az a pofon elcsattant!”
 csavar;Rejto_Jeno;LÉGIÓS TISZTELETADÁS: Valahányszor a műsorvezető kimondja a nevedet, vigyázzba kell vágnod magad és tisztelegned kell!
 csavar;Rejto_Jeno;POFON-SZIMULÁTOR: A beszélgetés közben mindenki úgy tesz, mintha egy hatalmas hajó fedélzetén imbolyogna a viharban!
