@@ -1,34 +1,63 @@
-# 🎭 Inkognitó – Talk & Game Show (Társasjáték Prototípus)
+# 🎭 Inkognitó – Családi Talk & Game Show
 
-Interaktív, improvizációs és blöffölős partijáték prototípus **Streamlitben**, amelyet a színházi *Inkognitó – Talk and Game Show* alapkoncepciója ihletett.
+Interaktív, családbarát improvizációs és blöffölős partijáték **Streamlitben**, amelyet az *Inkognitó – Talk and Game Show* és a *Beugró* színházi formátuma, valamint a *Dixit* szavazási mechanikája ihletett.
 
-## 🎯 A projekt célja
-Ez az alkalmazás digitális tesztkörnyezetként szolgál a játékmenet, a szerepkártyák és a műsorvezetői csavarok kipróbálásához, mielőtt a végleges kártyapaklik és a doboz fizikai nyomtatásba kerülnek.
+Az alkalmazás egyszerre működik digitális társasjátékként (4–8 főre) és **nyomdakész PDF-generátorként**, amellyel a tesztelés után bármikor kinyomtathatók a fizikai kártyapaklik.
 
-## 🕹️ Játékszabályok röviden
-1. **Szereposztás (4–8 fő):** Minden körben van egy **Műsorvezető**, a többiek pedig **Színészek**, akik egy-egy titkos karaktert húznak.
-2. **Talk Show fázis:** A műsorvezető feltesz egy megosztó vagy kínos kérdést a Témakártyáról, a játékosok pedig a saját karakterük stílusában válaszolnak és vitatkoznak.
-3. **Game Show csavarok:** A műsorvezető beszélgetés közben váratlan **Csavarkártyákat** dob be, amelyek azonnali viselkedésbeli szabályokat kényszerítenek a játékosokra.
-4. **Leleplezés és pontozás:** A kör végén mindenki tippel, ki kit játszott.
-   - **Nyomozók:** +1 pont minden helyesen eltalált karakterért.
-   - **Színészek:** +2 pont, ha legalább 1 ember rájött a szerepükre, de nem mindenki (ha túl óvatosak voltak és senki sem találta el, 0 pont jár).
+---
 
-## 🚀 Telepítés és futtatás helyben
+## 📦 Választható kártyapaklik (`kartyak.csv`)
 
-1. Klónozd a repót:
-   ```bash
-   git clone https://github.com
-   cd inkognito-tarsasjatek
-   ```
-2. Telepítsd a függőségeket:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Indítsd el a Streamlit alkalmazást:
-   ```bash
-   streamlit run app.py
-   ```
+A játék külső CSV-adatbankból dolgozik, amelyből az oldalsávon tetszőleges paklik kapcsolhatók be vagy ki:
+* **`Csaladi_Humor`**: Gyerekek és felnőttek számára is könnyen eljátszható, vicces karakterek és helyzetek.
+* **`Szinhazi_Teadelutan`**: Elegáns, ötórai tea hangulatú rejtélyes figurák.
+* **`Beugro`**: 12 klasszikus, improvizációs kényszerhelyzet (pl. *Váltóláz*, *Csak kérdéssel*, *Érzelmi hullámvasút*, *Ábécé-lánc*).
+* **`Halado_Ikertestver`**: Egymásra megtévesztésig hasonlító, becsapós szereppárok rutinosabb játékosoknak.
+* **`Rejto_Jeno`**: Tematikus kiegészítő csomag Piszkos Fred, Fülig Jimmy, Senki Alfonz és más Rejtő-figurák világával.
 
-## 🛠️ Testreszabás és nyomtatás előkészítése
-- Az alkalmazás bal oldali sávjában (**Kártyapaklik szerkesztése**) játék közben is írhattok új szerepeket, belső poénokat és csavarokat.
-- A tesztjátékok után a legjobban bevált szövegekből készíthető el a nyomtatható PDF kártyapakli.
+---
+
+## 🕹️ Játékmenet és Szabályok
+
+1. **Beállítások (4–8 fő):** Játékosok felvétele, aktív paklik kiválasztása és a körlimit beállítása (alapértelmezetten mindenki egyszer kerül sorra műsorvezetőként).
+2. **Titkos szereposztás:** A kör **Műsorvezetője** moderálja a játékot, a **Színészek** pedig egyenként, titokban megtekintik a karakterüket.
+3. **3 színházi feladat egy körön belül:**
+   * **1/3. Sztorizás (Témakártya):** Ismerkedés és történetmesélés a karakter stílusában.
+   * **2/3. Kényszerhelyzet (Csavarkártya):** A műsorvezető váratlan viselkedési szabályt vezet be.
+   * **3/3. Gyorsvillám (Asszociáció):** Pörgős, egymondatos reakciók időnyomás alatt.
+4. **Dixit-stílusú Titkos Szavazás:** A kör végén a valódi szerepek mellé **2 csali kártya** keveredik, és mindenki titokban megtippeli, ki kicsoda volt.
+
+### 🏆 Kiegyenlített Pontozás
+* **🎭 Színész (+3 pont):** Ha **legalább 1 játékos eltalálta** a karakterét, de **nem mindenki** (ha mindenki rájött vagy senki sem találta el, 0 pont jár).
+* **🕵️ Nyomozó (+1 pont / találat):** Minden játékos (a műsorvezető is) kap +1 pontot minden helyesen eltalált színészért.
+* **🎙️ Műsorvezetői bónusz (+2 pont):** Ha a műsorvezetőnek a kérdéseivel és csavarjaival sikerült teljesen lebuktatnia legalább egy színészt (akit mindenki eltalált).
+
+---
+
+## 🖨️ Nyomtatás és Fizikai Gyártás
+
+A bal oldali sávban található **📄 Teljes Kártyapakli PDF generálása** gomb az aktuálisan kiválasztott paklikból egyetlen kattintással A4-es, **vágójelekkel ellátott** PDF-et készít (szabványos `63 × 88 mm` kártyaméretben):
+* 🟣 **Lila:** Szerepkártyák
+* 🔵 **Kék:** Témakártyák
+* 🟠 **Narancs:** Csavarkártyák
+* 🟢 **Zöld:** Villámkérdések
+
+---
+
+## 🚀 Telepítés és Futtatás
+
+```bash
+git clone https://github.com
+cd incognito
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+### Fájlstruktúra
+```text
+incognito/
+├── app.py              # Fő Streamlit alkalmazás és PDF-generátor
+├── kartyak.csv         # Bővíthető kártya-adatbank (pontosvesszővel tagolt UTF-8)
+├── requirements.txt    # Szükséges Python csomagok (streamlit, reportlab, pandas)
+└── README.md           # Dokumentáció
+```
