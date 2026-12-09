@@ -13,7 +13,7 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.lib.utils import simpleSplit
 
-st.set_page_config(page_title="Inkognitó – Családi Talk & Game Show", page_icon="🎭", layout="centered")
+st.set_page_config(page_title="Maszkabál – Családi Talk & Game Show", page_icon="🎭", layout="centered")
 
 FALLBACK_CARDS = [
     {"tipus": "szerep", "kategoria": "Csaladi_Humor", "szoveg": "Kétbalkezes bűvész, akinek minden trükkje balul sül el, de úgy tesz, mintha így tervezte volna"},
@@ -25,9 +25,9 @@ FALLBACK_CARDS = [
     {"tipus": "tema", "kategoria": "Csaladi_Humor", "szoveg": "Hogyan élnél túl egy lakatlan szigeten csak azokkal a tárgyakkal, amik most a zsebedben vannak?"},
     {"tipus": "tema", "kategoria": "Csaladi_Humor", "szoveg": "Ha holnap reggel te lennél az ország királya/királynője, mi lenne az első 3 vicces törvényed?"},
     {"tipus": "tema", "kategoria": "Csaladi_Humor", "szoveg": "Milyen szupererőt választanál, ha csak egy teljesen haszontalan képességet kaphatnál?"},
-    {"tipus": "csavar", "kategoria": "Beugro", "szoveg": "Mostantól minden mondatodban szerepelnie kell egy állat nevének!"},
-    {"tipus": "csavar", "kategoria": "Beugro", "szoveg": "Minden válaszodat egy kérdéssel kell kezdened!"},
-    {"tipus": "csavar", "kategoria": "Beugro", "szoveg": "Mostantól mindenki csak suttogva beszélhet, mintha titkos küldetésen lennétek!"}
+    {"tipus": "csavar", "kategoria": "Kenyszerhelyzet", "szoveg": "Mostantól minden mondatodban szerepelnie kell egy állat nevének!"},
+    {"tipus": "csavar", "kategoria": "Kenyszerhelyzet", "szoveg": "Minden válaszodat egy kérdéssel kell kezdened!"},
+    {"tipus": "csavar", "kategoria": "Kenyszerhelyzet", "szoveg": "Mostantól mindenki csak suttogva beszélhet, mintha titkos küldetésen lennétek!"}
 ]
 
 DEFAULT_RAPID_QUESTIONS = [
@@ -110,7 +110,7 @@ def generate_cards_pdf(roles, topics, twists, rapids):
 
         c.setFillColor(HexColor(border_hex))
         c.setFont("DejaVuSans", 9)
-        c.drawCentredString(x + card_w / 2, y + card_h - 11 * mm, f"INKOGNITÓ - {category}")
+        c.drawCentredString(x + card_w / 2, y + card_h - 11 * mm, f"MASZKABÁL - {category}")
 
         c.setFillColor(HexColor("#1A1A1A"))
         font_size = 10
@@ -127,8 +127,6 @@ def generate_cards_pdf(roles, topics, twists, rapids):
     c.save()
     buffer.seek(0)
     return buffer
-
-# --- SESSION STATE ---
 defaults = {
     "players": ["Anna", "Bence", "Csilla", "Dávid"],
     "scores": {},
@@ -177,7 +175,7 @@ with st.sidebar:
     st.divider()
     if st.button("📄 Teljes Kártyapakli PDF generálása", use_container_width=True):
         pdf_bytes = generate_cards_pdf(roles_list, topics_list, twists_list, DEFAULT_RAPID_QUESTIONS)
-        st.download_button("⬇️ PDF letöltése (A4, 4 paklival)", data=pdf_bytes, file_name="inkognito_csaladi_kartyak.pdf", mime="application/pdf", use_container_width=True)
+        st.download_button("⬇️ PDF letöltése (A4, 4 paklival)", data=pdf_bytes, file_name="maszkabal_kartyak.pdf", mime="application/pdf", use_container_width=True)
 
 def render_scoreboard():
     if st.session_state.scores:
@@ -212,11 +210,10 @@ def start_new_round():
     st.session_state.host_bonus_earned = False
     st.session_state.phase = "reveal"
 
-st.title("🎭 Inkognitó – Családi Talk & Game Show")
+st.title("🎭 Maszkabál – Családi Talk & Game Show")
 if st.session_state.phase != "setup":
     render_scoreboard()
 
-# 1. BEÁLLÍTÁSOK ÉS KÖRLIMIT
 if st.session_state.phase == "setup":
     st.subheader("1. Játékosok (4–8 fő) és Körlimit")
     new_player = st.text_input("Új játékos neve:", placeholder="Pl. Bence")
@@ -248,8 +245,6 @@ if st.session_state.phase == "setup":
             st.rerun()
     else:
         st.warning("Legalább 4 játékos szükséges!")
-
-# 2. TITKOS SZEREPEK KIOSZTÁSA
 elif st.session_state.phase == "reveal":
     actors = list(st.session_state.assignments.keys())
     st.info(f"🎙️ **{st.session_state.round_num} / {st.session_state.max_rounds}. kör** | Műsorvezető: **{st.session_state.host}**")
@@ -273,7 +268,6 @@ elif st.session_state.phase == "reveal":
             st.session_state.phase = "play"
             st.rerun()
 
-# 3. SZÍNHÁZI FELADATOK (3 ELTÉRŐ MŰFAJÚ FELADAT)
 elif st.session_state.phase == "play":
     st.subheader(f"🎙️ Műsorvezető: {st.session_state.host} | {st.session_state.round_num}/{st.session_state.max_rounds}. kör")
 
@@ -284,13 +278,13 @@ elif st.session_state.phase == "play":
         if st.button("🔄 Másik téma") and topics_list:
             st.session_state.current_topic = random.choice(topics_list)
             st.rerun()
-        if st.button("➡️ Tovább a 2. feladathoz (Csavar)", type="primary", use_container_width=True):
+        if st.button("➡️ Tovább a 2. feladathoz (Kényszerhelyzet)", type="primary", use_container_width=True):
             st.session_state.task_step = 2
             st.session_state.current_twist = random.choice(twists_list) if twists_list else ""
             st.rerun()
 
     elif st.session_state.task_step == 2:
-        st.markdown("### 2/3. feladat: Kényszerhelyzet (Beugró Csavar)")
+        st.markdown("### 2/3. feladat: Kényszerhelyzet (Csavarkártya)")
         st.caption("A műsorvezető új szabályt hoz! Folytassátok a beszélgetést ezzel a vicces nehezítéssel.")
         st.warning(f"#### ⚡ {st.session_state.current_twist}")
         if st.button("🎲 Új csavar húzása") and twists_list:
@@ -308,14 +302,14 @@ elif st.session_state.phase == "play":
         if st.button("🔄 Új villámkérdés"):
             st.session_state.current_rapid = random.choice(DEFAULT_RAPID_QUESTIONS)
             st.rerun()
-        if st.button("🗳️ Kör lezárása és Dixit-szavazás indítása", type="primary", use_container_width=True):
+        if st.button("🗳️ Kör lezárása és Titkos Leleplezés indítása", type="primary", use_container_width=True):
             st.session_state.voter_index = 0
             st.session_state.votes = {}
             st.session_state.phase = "vote"
             st.rerun()
-# 4. DIXIT-STÍLUSÚ TITKOS SZAVAZÁS
+
 elif st.session_state.phase == "vote":
-    st.subheader("🗳️ Dixit-stílusú Titkos Szavazás")
+    st.subheader("🗳️ Titkos Leleplezés (Szavazás)")
     voters = st.session_state.players
     actors = list(st.session_state.assignments.keys())
 
@@ -370,7 +364,6 @@ elif st.session_state.phase == "vote":
             st.session_state.phase = "results"
             st.rerun()
 
-# 5. KÖR VÉGI EREDMÉNYEK
 elif st.session_state.phase == "results":
     st.subheader(f"🎭 {st.session_state.round_num}. kör leleplezése")
     for actor, true_role in st.session_state.assignments.items():
@@ -391,13 +384,12 @@ elif st.session_state.phase == "results":
             st.session_state.phase = "gameover"
             st.rerun()
 
-# 6. VÉGEREDMÉNY
 elif st.session_state.phase == "gameover":
     st.balloons()
     st.header("🏆 Vége a játéknak! Íme a végeredmény:")
     sorted_final = sorted(st.session_state.scores.items(), key=lambda x: x[1], reverse=True)
     winner, top_score = sorted_final[0]
-    st.success(f"🥇 **A játék Mesterálarcosa: {winner} ({top_score} pont)!**")
+    st.success(f"🥇 **A Maszkabál Mesterálarcosa: {winner} ({top_score} pont)!**")
 
     if st.button("🔄 Új játék indítása", type="primary", use_container_width=True):
         st.session_state.phase = "setup"
