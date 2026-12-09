@@ -52,3 +52,21 @@ csavar;Beugro;ÁLLATI ÖSZTÖN: Minden egyes mondatodba bele kell szőnöd egy �
 csavar;Beugro;SZAPPANOPERA-DRÁMA: Bármilyen hétköznapi dolgot mond a másik, reagálj rá úgy, mintha most tudtad volna meg, hogy ő az eltitkolt ikertestvéred!
 csavar;Beugro;SUTTOGÓ ÖSSZEESKÜVÉS: Mostantól mindenki csak suttogva beszélhet, és úgy kell viselkednetek, mintha lehallgatnák a szobát!
 csavar;Beugro;KÖTELEZŐ BÓK: Minden válaszodat azzal kell kezdened, hogy megdicséred a tőled jobbra ülő játékos valamelyik ruhadarabját vagy frizuráját!
+szerep;Rejto_Jeno;Piszkos Fred, a Kapitány: Mindenbe belekötsz, pesszimistán morogsz, és mindenről eszedbe jut egy régi kikötői balhé
+szerep;Rejto_Jeno;Fülig Jimmy: Lelkes, de kétbalkezes matróz vagy, aki mindent félreért, és folyamatosan egy hajónaplóba jegyzetel
+szerep;Rejto_Jeno;Senki Alfonz: Flegma, zseniális szélhámos vagy, aki minden kínos helyzetből egy abszurd, de hihető hazugsággal vágja ki magát
+szerep;Rejto_Jeno;Tuskó Hopkins: Hatalmas erejű, de végtelenül jámbor légiós vagy, aki mindent szó szerint vesz és udvariasan bólogat
+szerep;Rejto_Jeno;Csülök: Álmodozó, romantikus lelkű világcsavargó vagy, aki minden történetet a szerelemre és a költészetre terel
+szerep;Rejto_Jeno;Wagner úr: Folyamatosan panaszkodó, örökké éhes és sértődött potyautas vagy, aki mindenért kártérítést követel
+szerep;Rejto_Jeno;Troppauer Hümér: Kőkemény öklű, de érzékeny lelkű költő vagy, aki minden válaszába belesző egy rímet vagy verssort
+szerep;Rejto_Jeno;Vanek úr: Csendes, udvarias hivatalnoknak tűnsz, aki váratlanul elképesztő kémtörténetekkel rukkol elő
+szerep;Rejto_Jeno;Potroh Félix: Örökké izzadó, mindentől megijedő vendéglős vagy, aki attól tart, hogy a többiek fizetés nélkül távoznak
+szerep;Rejto_Jeno;Gorilla (Buzgó Mócsing): Túlbuzgó, minden lében kanál nyomozó vagy, aki a legártatlanabb mondatban is összeesküvést sejt
+tema;Rejto_Jeno;Hogyan keveredtél bele egy olyan verekedésbe egy kikötői kocsmában, amit elvileg el akartál kerülni?
+tema;Rejto_Jeno;Mi volt a legabszurdabb áru, amit valaha elcseréltél a sivatag közepén egy tevén kívül?
+tema;Rejto_Jeno;Ha ma este eltűnne a hajó kapitányának aranyórája, hogyan bizonyítanád be, hogy nem te voltál?
+tema;Rejto_Jeno;Milyen álnevet és hamis útlevelet használnál, ha azonnal el kellene hagynod a kikötőt?
+csavar;Rejto_Jeno;KIKÖTŐI ALIBI: Minden válaszodat azzal kell kezdened, hogy „Én ott sem voltam, amikor az a pofon elcsattant!”
+csavar;Rejto_Jeno;LÉGIÓS TISZTELETADÁS: Valahányszor a műsorvezető kimondja a nevedet, vigyázzba kell vágnod magad és tisztelegned kell!
+csavar;Rejto_Jeno;POFON-SZIMULÁTOR: A beszélgetés közben mindenki úgy tesz, mintha egy hatalmas hajó fedélzetén imbolyogna a viharban!
+csavar;Rejto_Jeno;REJTŐI SZÓFORDULAT: Minden megszólalásodba bele kell szőnöd egy kitalált, egzotikus hangzású idegen szót vagy városnevet!
