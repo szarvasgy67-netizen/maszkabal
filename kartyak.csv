@@ -1,72 +1,119 @@
-tipus;kategoria;szoveg
-szerep;Csaladi_Humor;Kétbalkezes bűvész, akinek minden trükkje balul sül el, de úgy tesz, mintha pontosan így tervezte volna
-szerep;Csaladi_Humor;Időutazó a kőkorszakból, aki próbál modern embernek látszani, de minden kütyütől megijed
-szerep;Csaladi_Humor;Titkos szuperhős, aki megpróbálja eltitkolni a szupererejét, de néha véletlenül elszólja magát
-szerep;Csaladi_Humor;Világhírű állatidomár, aki azt hiszi, a többi játékos valójában idomított állat
-szerep;Csaladi_Humor;Ufó-kutató, aki meg van győződve róla, hogy a szobában mindenki földönkívüli álruhában
-szerep;Csaladi_Humor;Királyi fenség egy mesebeli országból, aki nem érti, miért nem hajol meg előtte senki
-szerep;Csaladi_Humor;Túlzóan lelkes tornatanár, aki minden válasz közben bemelegítő gyakorlatokat akar végeztetni
-szerep;Csaladi_Humor;Mindent jobban tudó feltaláló, aki minden problémára egy abszurd, működésképtelen gépet ajánl
-szerep;Csaladi_Humor;Félénk szellem, aki megpróbál ijesztő lenni, de valójában mindentől megriad
-szerep;Szinhazi_Teadelutan;Előkelő angol arisztokrata, aki titokban a teáskanalakat akarja zsebre tenni
-szerep;Szinhazi_Teadelutan;Külföldi operaénekes, aki egy szót sem ért magyarul, csak drámaian bólogat és énekelve válaszol
-szerep;Szinhazi_Teadelutan;Nyugdíjas mesterdetektív, aki mindenki másról titkos jegyzeteket készít a fejében
-szerep;Szinhazi_Teadelutan;Világhírű cukrász, aki rosszul van a bolti süteményektől, de udvariasságból dicséri őket
-szerep;Szinhazi_Teadelutan;Híres hipnotizőr, aki azt hiszi, egyetlen csettintéssel mindenkit irányít az asztalnál
-szerep;Szinhazi_Teadelutan;Ünnepelt filmsztár, aki azt hiszi, mindenki autogramot és közös fotót akar tőle
-szerep;Halado_Ikertestver;Titkos lottónyertes milliárdos, aki mindenáron szegénynek és spórolósnak akar tűnni
-szerep;Halado_Ikertestver;Teljesen eladósodott nemes, aki mindenáron dúsgazdagnak és nagylelkűnek akar látszani
-szerep;Halado_Ikertestver;Időutazó a múltból (1700-as évek), aki próbálja leplezni, hogy semmit sem ért a mai világból
-szerep;Halado_Ikertestver;Időutazó a jövőből (3000-es évek), aki próbálja leplezni, hogy unalmasnak és régimódinak tartja a mát
-szerep;Halado_Ikertestver;Beépített titkos ügynök, aki azt hiszi, a szobában mindenki más is kém
-szerep;Halado_Ikertestver;Minden lében kanál pletykalap-újságíró, aki szaftos titkokat próbál kiszedni mindenkiből
-szerep;Halado_Ikertestver;Sötétségtől és vértől rettegő vámpír, aki próbál teljesen átlagos embernek tűnni
-szerep;Halado_Ikertestver;Teliholdtól félő vérfarkas, aki próbálja eltitkolni a szőrösödését és az állati ösztöneit
-szerep;Halado_Ikertestver;Hivatásos hazugságvizsgáló, aki minden apró részletre gyanakszik a többiek sztorijában
-szerep;Halado_Ikertestver;Kényszeres füllentő, aki még a saját nevéről és reggelijéről is kénytelen hazudni
-szerep;Halado_Ikertestver;Külföldi kém, aki tökéletesen beszél magyarul, de egyetlen magyar szólást sem ért
-szerep;Halado_Ikertestver;Amatőr színész, aki azt hiszi, ez az egész beszélgetés egy titkos válogató egy főszerepre
-szerep;Rejto_Jeno;Piszkos Fred, a Kapitány: Mindenbe belekötsz, pesszimistán morogsz, és mindenről eszedbe jut egy régi kikötői balhé
-szerep;Rejto_Jeno;Fülig Jimmy: Lelkes, de kétbalkezes matróz vagy, aki mindent félreért, és folyamatosan egy hajónaplóba jegyzetel
-szerep;Rejto_Jeno;Senki Alfonz: Flegma, zseniális szélhámos vagy, aki minden kínos helyzetből egy abszurd, de hihető hazugsággal vágja ki magát
-szerep;Rejto_Jeno;Tuskó Hopkins: Hatalmas erejű, de végtelenül jámbor légiós vagy, aki mindent szó szerint vesz és udvariasan bólogat
-szerep;Rejto_Jeno;Csülök: Álmodozó, romantikus lelkű világcsavargó vagy, aki minden történetet a szerelemre és a költészetre terel
-szerep;Rejto_Jeno;Wagner úr: Folyamatosan panaszkodó, örökké éhes és sértődött potyautas vagy, aki mindenért kártérítést követel
-szerep;Rejto_Jeno;Troppauer Hümér: Kőkemény öklű, de érzékeny lelkű költő vagy, aki minden válaszába belesző egy rímet vagy verssort
-szerep;Rejto_Jeno;Vanek úr: Csendes, udvarias hivatalnoknak tűnsz, aki váratlanul elképesztő kémtörténetekkel rukkol elő
-szerep;Rejto_Jeno;Potroh Félix: Örökké izzadó, mindentől megijedő vendéglős vagy, aki attól tart, hogy a többiek fizetés nélkül távoznak
-szerep;Rejto_Jeno;Gorilla (Buzgó Mócsing): Túlbuzgó, minden lében kanál nyomozó vagy, aki a legártatlanabb mondatban is összeesküvést sejt
-tema;Csaladi_Humor;Hogyan élnél túl egy lakatlan szigeten csak azokkal a tárgyakkal, amik most a zsebedben vannak?
-tema;Csaladi_Humor;Ha holnap reggel te lennél az ország királya/királynője, mi lenne az első 3 vicces törvényed?
-tema;Csaladi_Humor;Mi volt a legabszurdabb kifogás, amivel valaha kimagyaráztál egy késést?
-tema;Csaladi_Humor;Milyen szupererőt választanál, ha csak egy teljesen haszontalan képességet kaphatnál?
-tema;Csaladi_Humor;Ha nyitnál egy saját állatkertet vagy vidámparkot, mi lenne benne a fő attrakció?
-tema;Csaladi_Humor;Mit főznél egy királyi lakomára, ha csak olyan dolgokat használhatsz, amik most a konyhában vannak?
-tema;Szinhazi_Teadelutan;Milyen titkos családi kincset rejtegetsz a padláson, amiről senki sem tud?
-tema;Szinhazi_Teadelutan;Mi volt a legviccesebb baki, ami egy díszvacsorán vagy ünnepségen történt veled?
-tema;Szinhazi_Teadelutan;Ha ma este eltűnne a legszebb sütemény az asztalról, kit gyanúsítanál először és miért?
-tema;Szinhazi_Teadelutan;Milyen álnéven jelentkeznél be egy kastélyszállóba, ha álruhában utaznál?
-tema;Halado_Ikertestver;Mennyit fizettél a legutóbbi nagyobb vásárlásodért, és megérte-e az árát?
-tema;Halado_Ikertestver;Milyen szokásodról derülne ki azonnal, hogy kilóg a lóláb, ha egy hétig együtt laknánk?
-tema;Halado_Ikertestver;Mi az a hely vagy napszak, amit mindenáron elkerülsz, és miért?
-tema;Halado_Ikertestver;Ha most azonnal átvizsgálnák a táskádat vagy a zsebeidet, mit lenne a legnehezebb megmagyarázni?
-tema;Rejto_Jeno;Hogyan keveredtél bele egy olyan verekedésbe egy kikötői kocsmában, amit elvileg el akartál kerülni?
-tema;Rejto_Jeno;Mi volt a legabszurdabb áru, amit valaha elcseréltél a sivatag közepén egy tevén kívül?
-tema;Rejto_Jeno;Ha ma este eltűnne a hajó kapitányának aranyórája, hogyan bizonyítanád be, hogy nem te voltál?
-tema;Rejto_Jeno;Milyen álnevet és hamis útlevelet használnál, ha azonnal el kellene hagynod a kikötőt?
-csavar;Kenyszerhelyzet;VÁLTÓLÁZ: A műsorvezető bármikor tapsol egyet – ilyenkor az éppen beszélőnek azonnal az ellenkezőjét kell mondania annak, amit az előbb állított!
-csavar;Kenyszerhelyzet;CSAK KÉRDÉSSEL: Minden egyes megszólalásodnak kérdő mondatnak kell lennie – aki kijelentő mondatot mond, kiesik ebből a körből!
-csavar;Kenyszerhelyzet;ÉRZELMI HULLÁMVASÚT: A műsorvezető 15 másodpercenként bemond egy érzelmet (pl. rettegés, eufória, düh, zokogás), és azonnal abban a hangulatban kell folytatnod!
-csavar;Kenyszerhelyzet;ÁBÉCÉ-LÁNC: A beszélgetésben minden új mondatnak az ábécé soron következő betűjével kell kezdődnie (A, B, C, D...)!
-csavar;Kenyszerhelyzet;TÚLZÓ GESZTIKULÁLÁS: Egyik színésznek hátra kell tennie a kezét, és a mellette ülő dugja át a saját karjait a hóna alatt – ő gesztikulál helyette beszéd közben!
-csavar;Kenyszerhelyzet;IDEGEN NYELVŰ SZINKRON: Az egyik színész halandzsa nyelven beszél, a mellette ülő pedig a saját karaktere stílusában „szinkrontolmácsolja” őt!
-csavar;Kenyszerhelyzet;TILTOTT SZÓ: A műsorvezető kijelöl egy gyakori szót (pl. „én”, „nem”, „hogy”, „igen”) – aki kimondja, azonnal kap egy vicces büntetőfeladatot!
-csavar;Kenyszerhelyzet;LASSÍTOTT FELVÉTEL: A műsorvezető „Lassítás!” felkiáltására mindenki extrém lassan mozog és mély, elnyújtott hangon beszél, amíg új jelet nem kap!
-csavar;Kenyszerhelyzet;ÁLLATI ÖSZTÖN: Minden egyes mondatodba bele kell szőnöd egy állat nevét úgy, hogy az természetesnek tűnjön a sztoriban!
-csavar;Kenyszerhelyzet;SZAPPANOPERA-DRÁMA: Bármilyen hétköznapi dolgot mond a másik, reagálj rá úgy, mintha most tudtad volna meg, hogy ő az eltitkolt ikertestvéred!
-csavar;Kenyszerhelyzet;SUTTOGÓ ÖSSZEESKÜVÉS: Mostantól mindenki csak suttogva beszélhet, és úgy kell viselkednetek, mintha lehallgatnák a szobát!
-csavar;Kenyszerhelyzet;KÖTELEZŐ BÓK: Minden válaszodat azzal kell kezdened, hogy megdicséred a tőled jobbra ülő játékos valamelyik ruhadarabját vagy frizuráját!
-csavar;Rejto_Jeno;KIKÖTŐI ALIBI: Minden válaszodat azzal kell kezdened, hogy „Én ott sem voltam, amikor az a pofon elcsattant!”
-csavar;Rejto_Jeno;LÉGIÓS TISZTELETADÁS: Valahányszor a műsorvezető kimondja a nevedet, vigyázzba kell vágnod magad és tisztelegned kell!
-csavar;Rejto_Jeno;POFON-SZIMULÁTOR: A beszélgetés közben mindenki úgy tesz, mintha egy hatalmas hajó fedélzetén imbolyogna a viharban!
-csavar;Rejto_Jeno;REJTŐI SZÓFORDULAT: Minden megszólalásodba bele kell szőnöd egy kitalált, egzotikus hangzású idegen szót vagy városnevet!
+tipus;kategoria;cim;szoveg;extra
+szerep;Csaladi_Humor;KÉTBALKEZES BŰVÉSZ;Minden trükkje balul sül el, de úgy tesz, mintha pontosan így tervezte volna;
+szerep;Csaladi_Humor;KŐKORSZAKI IDŐUTAZÓ;Próbál modern embernek látszani, de minden kütyütől és géptől megijed;
+szerep;Csaladi_Humor;TITKOS SZUPERHŐS;Megpróbálja eltitkolni a szupererejét, de néha véletlenül elszólja magát;
+szerep;Csaladi_Humor;VILÁGHÍRŰ ÁLLATIDOMÁR;Azt hiszi, a többi játékos valójában idomított állat a porondon;
+szerep;Csaladi_Humor;UFÓ-KUTATÓ;Meg van győződve róla, hogy a szobában mindenki földönkívüli álruhában;
+szerep;Csaladi_Humor;MESEBELI KIRÁLYI FENSÉG;Nem érti, miért nem hajol meg előtte senki ezen a furcsa helyen;
+szerep;Csaladi_Humor;LELKES TORNATANÁR;Minden válasz közben bemelegítő gyakorlatokat akar végeztetni a többiekkel;
+szerep;Csaladi_Humor;ŐRÜLT FELTALÁLÓ;Minden problémára egy abszurd, működésképtelen gépet ajánl;
+szerep;Csaladi_Humor;FÉLÉNK SZELLEM;Megpróbál ijesztő lenni, de valójában mindentől megriad;
+szerep;Csaladi_Humor;VISSZAVONULT KALÓZKAPITÁNY;Mindenről a tenger, a kincsek és a falába jut eszébe egy panelházban is;
+szerep;Csaladi_Humor;TÚLÓVÓ NAGYMAMA;Mindenkit meg akar etetni és fel akar öltöztetni, mert szerinte mindenki fázik;
+szerep;Csaladi_Humor;VILÁGBAJNOK ALSZÓ;Minden mondat közben majdnem elalszik, de hirtelen felriadva bölcsnek tűnik;
+szerep;Szinhazi_Teadelutan;ANGOL ARISZTOKRATA;Előkelő modorú nemes, aki titokban a teáskanalakat akarja zsebre tenni;
+szerep;Szinhazi_Teadelutan;KÜLFÖLDI OPERAÉNEKES;Egy szót sem ért magyarul, csak drámaian bólogat és énekelve válaszol;
+szerep;Szinhazi_Teadelutan;NYUGDÍJAS MESTERDETEKTÍV;Mindenki másról titkos jegyzeteket készít a fejében és gyanakszik;
+szerep;Szinhazi_Teadelutan;VILÁGHÍRŰ CUKRÁSZ;Rosszul van a bolti süteményektől, de udvariasságból agyondicséri őket;
+szerep;Szinhazi_Teadelutan;HÍRES HIPNOTIZŐR;Azt hiszi, egyetlen csettintéssel mindenkit irányít az asztalnál;
+szerep;Szinhazi_Teadelutan;ÜNNEPELT FILMSZTÁR;Azt hiszi, mindenki autogramot és közös fotót akar tőle;
+szerep;Szinhazi_Teadelutan;SZIGORÚ ETIKETT-TANÁR;Mindenki testtartását és teázási szokásait lesi és finoman kijavítja;
+szerep;Szinhazi_Teadelutan;ELFELEDETT KÖLTŐZSENI;Minden egyszerű kérdésre mély, érthetetlen filozófiai hasonlattal felel;
+szerep;Szinhazi_Teadelutan;KIRÁLYI ÉTELKÓSTOLÓ;Minden falat és korty előtt attól retteg, hogy megmérgezték a teát;
+szerep;Szinhazi_Teadelutan;MŰGYŰJTŐ MILLIOMOS;Minden tárgyra árcédulát képzel és meg akarja vásárolni az asztal alól;
+szerep;Szinhazi_Teadelutan;PLETYKÁS KOMORNYIK;Úgy tesz, mintha csak szolgálna, de mindenki családi titkát ismeri;
+szerep;Szinhazi_Teadelutan;DRÁMAI SZÍNITANÁR;Mindenki válaszát egy színházi jelenetként értékeli és rendezi;
+szerep;Halado_Ikertestver;TITKOS LOTTÓNYERTES;Milliárdos, aki mindenáron szegénynek és spórolósnak akar tűnni;
+szerep;Halado_Ikertestver;ELADÓSODOTT NEMES;Nincstelen arisztokrata, aki mindenáron dúsgazdagnak és nagylelkűnek látszik;
+szerep;Halado_Ikertestver;IDŐUTAZÓ A MÚLTBÓL;Az 1700-as évekből jött, és leplezi, hogy semmit sem ért a mai világból;
+szerep;Halado_Ikertestver;IDŐUTAZÓ A JÖVŐBŐL;A 3000-es évekből jött, és leplezi, hogy régimódinak tartja a mát;
+szerep;Halado_Ikertestver;BEÉPÍTETT TITKOS ÜGYNÖK;Azt hiszi, a szobában mindenki más is kém, és kódolva beszél;
+szerep;Halado_Ikertestver;PLETYKALAP-ÚJSÁGÍRÓ;Minden lében kanál riporter, aki szaftos titkokat szed ki mindenkiből;
+szerep;Halado_Ikertestver;FÉLÉNK VÁMPÍR;Sötétségtől és vértől rettegő vámpír, aki átlagos embernek próbál tűnni;
+szerep;Halado_Ikertestver;TELIHOLDTÓL FÉLŐ VÉRFARKAS;Próbálja eltitkolni a szőrösödését és az állati ösztöneit;
+szerep;Halado_Ikertestver;HAZUGSÁGVIZSGÁLÓ;Hivatásos nyomozó, aki minden apró részletre gyanakszik a többiek sztorijában;
+szerep;Halado_Ikertestver;KÉNYSZERES FÜLLENTŐ;Még a saját nevéről és reggelijéről is kénytelen nagyot mondani;
+szerep;Halado_Ikertestver;KÜLFÖLDI KÉM;Tökéletesen beszél magyarul, de egyetlen magyar szólást sem ért;
+szerep;Halado_Ikertestver;AMATŐR SZÍNÉSZ;Azt hiszi, ez az egész beszélgetés egy titkos válogató egy főszerepre;
+szerep;Rejto_Jeno;PISZKOS FRED;Mindenbe belekötsz, pesszimistán morogsz, és mindenről eszedbe jut egy kikötői balhé;
+szerep;Rejto_Jeno;FÜLIG JIMMY;Lelkes, de kétbalkezes matróz vagy, aki mindent félreért, és hajónaplóba jegyzetel;
+szerep;Rejto_Jeno;SENKI ALFONZ;Flegma, zseniális szélhámos vagy, aki minden helyzetből abszurd hazugsággal vágja ki magát;
+szerep;Rejto_Jeno;TUSKÓ HOPKINS;Hatalmas erejű, jámbor légiós vagy, aki mindent szó szerint vesz és udvariasan bólogat;
+szerep;Rejto_Jeno;CSÜLÖK;Álmodozó, romantikus világcsavargó vagy, aki minden történetet a szerelemre terel;
+szerep;Rejto_Jeno;WAGNER ÚR;Folyamatosan panaszkodó, örökké éhes potyautas vagy, aki mindenért kártérítést követel;
+szerep;Rejto_Jeno;TROPPAUER HÜMÉR;Kőkemény öklű, érzékeny lelkű költő vagy, aki minden válaszába belesző egy rímet;
+szerep;Rejto_Jeno;VANEK ÚR;Csendes hivatalnoknak tűnsz, aki váratlanul elképesztő kémtörténetekkel rukkol elő;
+szerep;Rejto_Jeno;POTROH FÉLIX;Örökké izzadó vendéglős vagy, aki attól tart, hogy a többiek fizetés nélkül távoznak;
+szerep;Rejto_Jeno;BUZGÓ MÓCSING;Túlbuzgó nyomozó vagy, aki a legártatlanabb mondatban is összeesküvést sejt;
+szerep;Rejto_Jeno;GALAMBOS;Ravasz sivatagi kereskedő vagy, aki mindenre azonnal egy előnyös cserét ajánl;
+szerep;Rejto_Jeno;FŐTÖRZS;Üvöltöző, de vajszívű kiképző őrmester vagy, aki mindenkit vigyázzba akar állítani;
+tema;Csaladi_Humor;LAKATLAN SZIGET;Hogyan élnél túl egy lakatlan szigeten csak azokkal a tárgyakkal, amik most a zsebedben vannak?;Mit rendelsz egy puccos étteremben?
+tema;Csaladi_Humor;KIRÁLYI TÖRVÉNYEK;Ha holnap reggel te lennél az ország uralkodója, mi lenne az első 3 vicces törvényed?;Mi az a tárgy, ami nélkül ki sem lépsz reggel?
+tema;Csaladi_Humor;ABSZURD KIFOGÁS;Mi volt a legabszurdabb kifogás, amivel valaha kimagyaráztál egy hatalmas késést?;Ha egyetlen állatot tarthatnál a szobádban, mi lenne az?
+tema;Csaladi_Humor;HASZONTALAN SZUPERERŐ;Milyen szupererőt választanál, ha csak egy teljesen haszontalan képességet kaphatnál?;Mi a legfurcsább étel, amit valaha ettél?
+tema;Csaladi_Humor;SAJÁT VIDÁMPARK;Ha nyitnál egy saját állatkertet vagy vidámparkot, mi lenne benne a fő attrakció?;Mire költenél el egy láda aranyat 5 perc alatt?
+tema;Csaladi_Humor;KIRÁLYI LAKOMA;Mit főznél egy díszvacsorára, ha csak olyan dolgokat használhatsz, amik most a konyhában vannak?;Milyen nevet adnál egy új bolygónak?
+tema;Csaladi_Humor;ZUHANÓ LIFT;Egy elakadt liftben ragadtatok együtt – ki mit csinál, hogy megőrizze a nyugalmát?;Mit csinálsz, ha szembejön egy beszélő pingvin?
+tema;Csaladi_Humor;IDŐGÉP-HIBA;Véletlenül elromlott az időgép, és egy másik korban kötöttetek ki – hogyan illeszkedtek be?;Melyik mesehőssel cserélnél életet egy napra?
+tema;Szinhazi_Teadelutan;TITKOS CSALÁDI KINCS;Milyen titkos családi kincset rejtegetsz a padláson, amiről senki sem tud?;Melyik hírességgel teáznál legszívesebben?
+tema;Szinhazi_Teadelutan;DÍSZVACSORA BAKI;Mi volt a legviccesebb baki, ami egy elegáns ünnepségen vagy bálon történt veled?;Mi a legdrágább tárgy a táskádban?
+tema;Szinhazi_Teadelutan;ELTŰNT SÜTEMÉNY;Ha ma este eltűnne a legszebb sütemény az asztalról, kit gyanúsítanál először és miért?;Milyen teát vagy italt kérsz most?
+tema;Szinhazi_Teadelutan;KASTÉLYSZÁLLÓ ÁLNÉV;Milyen álnéven jelentkeznél be egy kastélyszállóba, ha inkognitóban utaznál?;Mi a legnagyobb gyengéd?
+tema;Szinhazi_Teadelutan;VÉGRENDELETEK;Egy titokzatos milliomos végrendeletének felolvasására hívtak titeket – miért pont te örökölnél?;Mit írnál a saját névjegykártyádra?
+tema;Szinhazi_Teadelutan;ÁRAMSZÜNET A BÁLON;Hirtelen elmegy az áram a palotában, és eltűnik a házigazda gyémántja – hol voltál?;Ki a leggyanúsabb az asztalnál?
+tema;Szinhazi_Teadelutan;KIRÁLYI FOGADÁS;Öt perced van lenyűgözni a királynőt, hogy meghívjon a nyári rezidenciájára – mivel dicsekszel?;Mi az a szó, amit sosem mondanál ki?
+tema;Szinhazi_Teadelutan;VONATUTAZÁS;Az Orient Expresszen utaztok egy fülkében, amikor hóvihar miatt megáll a vonat – mit teszel?;Mit mentenél ki először a bőröndödből?
+tema;Halado_Ikertestver;LEGUTÓBBI VÁSÁRLÁS;Mennyit fizettél a legutóbbi nagyobb vásárlásodért, és megérte-e az árát?;Mennyi készpénz van most nálad?
+tema;Halado_Ikertestver;EGYÜTTLAKÁS TITKA;Milyen szokásodról derülne ki azonnal, hogy kilóg a lóláb, ha egy hétig együtt laknánk?;Mi a kedvenc napszakod és miért?
+tema;Halado_Ikertestver;ELKERÜLT HELY;Mi az a hely vagy esemény, amit mindenáron elkerülsz, és miért?;Mitől félsz a legjobban a világon?
+tema;Halado_Ikertestver;TÁSKAVIZSGÁLAT;Ha most azonnal átvizsgálnák a táskádat vagy a zsebeidet, mit lenne a legnehezebb megmagyarázni?;Mi a valódi foglalkozásod?
+tema;Halado_Ikertestver;HATÁRELLENŐRZÉS;Egy szigorú vámos megállít titeket a határon – hogyan magyarázod ki a csomagodat?;Hova utazol valójában?
+tema;Halado_Ikertestver;BIZTONSÁGI KAMERA;Valaki feltörte az épület biztonsági rendszerét tegnap éjjel – mi az alibid?;Kiben bízol meg leginkább itt?
+tema;Halado_Ikertestver;TITKOS ÁRVERÉS;Egy zártkörű, titkos aukción ültök – mire licitálnál és mennyit adnál érte?;Mi az, amit sosem adnál el?
+tema;Halado_Ikertestver;HAZUGSÁGVIZSGÁLÓ;Mindenki rá van kötve egy hazugságvizsgálóra – mi az az egy dolog, amit biztosan bevallasz?;Hány éves vagy valójában?
+tema;Rejto_Jeno;KIKÖTŐI VEREKEDÉS;Hogyan keveredtél bele egy olyan kocsmai verekedésbe, amit elvileg el akartál kerülni?;Mit iszol egy kikötői kocsmában?
+tema;Rejto_Jeno;SIVATAGI CSERE;Mi volt a legabszurdabb áru, amit valaha elcseréltél a Szahara közepén egy tevén kívül?;Mennyit ér most a becsületed?
+tema;Rejto_Jeno;ELTŰNT ARANYÓRA;Ha ma este eltűnne a hajó kapitányának aranyórája, hogyan bizonyítanád be, hogy nem te voltál?;Hol voltál éjfélkor?
+tema;Rejto_Jeno;HAMIS ÚTLEVÉL;Milyen álnevet és hamis útlevelet használnál, ha azonnal el kellene hagynod a kikötőt?;Mi az igazi neved?
+tema;Rejto_Jeno;LÉGIÓS ERŐD;Bekerítették a sivatagi erődöt, és elfogyott az ivóvíz – mi a mentőterved?;Ki a legbátrabb itt?
+tema;Rejto_Jeno;SÜLLYEDŐ GŐZÖS;A rozoga teherhajó léket kapott a nyílt tengeren – miért pont te szállj be az egyetlen csónakba?;Mit dobsz ki a fedélzetről?
+tema;Rejto_Jeno;KÁRTYAPARTI;Egy füstös kaszinóban kártyáztok, amikor kiderül, hogy valaki hamis lapokkal játszik – ki volt az?;Mi a kabalád?
+tema;Rejto_Jeno;IDEGENLÉGIÓS SOROZÁS;Tévedésből beálltatok az idegenlégióba – hogyan próbálsz meg mégis meglógni a kiképzés elől?;Mire vagy a legbüszkébb?
+csavar;Kenyszerhelyzet;VÁLTÓLÁZ;A műsorvezető bármikor tapsol egyet – az éppen beszélőnek azonnal az ellenkezőjét kell mondania annak, amit előbb állított!;
+csavar;Kenyszerhelyzet;CSAK KÉRDÉSSEL;Minden egyes megszólalásodnak kérdő mondatnak kell lennie – aki kijelentő mondatot mond, veszít egy pontot!;
+csavar;Kenyszerhelyzet;ÉRZELMI HULLÁMVASÚT;A műsorvezető 15 másodpercenként bemond egy érzelmet (pl. rettegés, eufória, düh, zokogás) – azonnal úgy folytasd!;
+csavar;Kenyszerhelyzet;ÁBÉCÉ-LÁNC;A beszélgetésben minden új mondatnak az ábécé soron következő betűjével kell kezdődnie (A, B, C, D...)!;
+csavar;Kenyszerhelyzet;TÚLZÓ GESZTIKULÁLÁS;Az egyik színész hátrateszi a kezét, a mellette ülő pedig átdugja a saját karjait a hóna alatt – ő gesztikulál helyette!;
+csavar;Kenyszerhelyzet;IDEGEN NYELVŰ SZINKRON;Az egyik színész halandzsa nyelven beszél, a mellette ülő pedig a saját karaktere stílusában „szinkrontolmácsolja” őt!;
+csavar;Kenyszerhelyzet;TILTOTT SZÓ;A műsorvezető kijelöl két gyakori szót (pl. „én”, „nem”, „hogy”) – aki kimondja, azonnal tapsolnia kell egyet!;
+csavar;Kenyszerhelyzet;LASSÍTOTT FELVÉTEL;A műsorvezető „Lassítás!” jelére mindenki extrém lassan mozog és mély, elnyújtott hangon beszél a következő jelig!;
+csavar;Kenyszerhelyzet;ÁLLATI ÖSZTÖN;Minden egyes mondatodba bele kell szőnöd egy állat nevét úgy, hogy az természetesnek tűnjön a sztoriban!;
+csavar;Kenyszerhelyzet;SZAPPANOPERA-DRÁMA;Bármilyen hétköznapi dolgot mond a másik, reagálj rá úgy, mintha most tudtad volna meg, hogy ő az eltitkolt ikertestvéred!;
+csavar;Kenyszerhelyzet;SUTTOGÓ ÖSSZEESKÜVÉS;Mostantól mindenki csak suttogva beszélhet, és úgy kell viselkednetek, mintha lehallgatnák a szobát!;
+csavar;Kenyszerhelyzet;KÖTELEZŐ BÓK;Minden válaszodat azzal kell kezdened, hogy megdicséred a tőled jobbra ülő játékos öltözékét vagy stílusát!;
+csavar;Kenyszerhelyzet;VISSZHANG;Minden válaszodat azzal kell kezdened, hogy megismétled az előtted beszélő utolsó három szavát!;
+csavar;Kenyszerhelyzet;SZÁM-MÁNIA;Minden egyes mondatodban szerepelnie kell egy pontos számnak (pl. 3, 42, 1984, félmillió)!;
+csavar;Kenyszerhelyzet;RÍMFARAGÓ;Minden megszólalásod utolsó két sorának rímelnie kell egymásra!;
+csavar;Kenyszerhelyzet;MÚLT IDŐ TILALOM;Tilos múlt időt használnod – minden régi történetet úgy mesélj el, mintha most történne!;
+csavar;Kenyszerhelyzet;TÚLZÓ LELKESEDÉS;Mindenről úgy kell beszélned, mintha az lenne életed legnagyobb csodája és öröme!;
+csavar;Kenyszerhelyzet;PARANOIA;Minden mondatod végén gyanakodva körbe kell nézned, mintha valaki követne!;
+csavar;Kenyszerhelyzet;EGYSZAVAS NYITÁNY;Minden válaszodat egyetlen drámai felkiáltással kell kezdened (pl. „Hihetetlen!”, „Botrány!”, „Soha!”)!;
+csavar;Kenyszerhelyzet;TÖRTÉNELMI IDÉZET;Minden válaszodba bele kell szőnöd egy híres történelmi személy vagy mesehős nevét!;
+jellemvonas;Kameleon;NAGYMAMA-MÁNIA;Minden válaszodban meg kell említened a nagymamádat vagy egy régi családi receptet.;
+jellemvonas;Kameleon;SZÁM-FÓBIA;Rettenetesen félsz a számoktól – ha valaki számot mond, összerezzensz, és te sosem mondasz ki számot.;
+jellemvonas;Kameleon;TITKOS RAJONGÓ;Reménytelenül szerelmes vagy a tőled balra ülő játékosba, és ezt finoman jelzed neki.;
+jellemvonas;Kameleon;VISZKETŐ ORR;Minden alkalommal, amikor hazudsz vagy túlzol, meg kell vakarnod az orrodat.;
+jellemvonas;Kameleon;IDŐMÉRŐ;Folyamatosan az órádra vagy a csuklódra nézel, mintha 5 perc múlva indulna a vonatod.;
+jellemvonas;Kameleon;ALLERGIA A KÉRDÉSEKRE;Valahányszor valaki kérdést tesz fel neked, tüsszentened vagy köhögnöd kell egyet.;
+jellemvonas;Kameleon;BÜSZKE FELTALÁLÓ;Minden tárgyról, ami szóba kerül, azt állítod, hogy eredetileg te találtad fel.;
+jellemvonas;Kameleon;TISZTASÁGMÁNIA;Folyamatosan törölgeted az asztalt vagy a ruhádat, mert mindenhol port és bacilusokat látsz.;
+jellemvonas;Kameleon;SÜKET-EFFEKTUS;Minden második kérdést félreértesz, és valami teljesen másra válaszolsz először.;
+jellemvonas;Kameleon;NEVETŐGÖRCS;A legkomolyabb pillanatokban is elfojtott kuncogás tör rád, mintha valami vicces jutott volna eszedbe.;
+jellemvonas;Kameleon;BABONÁS;Minden baljós szó után lekopogod az asztalon, vagy a vállad fölött köpsz egyet.;
+jellemvonas;Kameleon;ÉHES VAGYOK;Minden hasonlatod ételekről szól, és láthatóan folyamatosan enni szeretnél.;
+jellemvonas;Kameleon;GYANAKVÓ;Minden válaszod után a tőled jobbra ülőre mutatsz, és gyanakodva méregeted.;
+jellemvonas;Kameleon;TÚL KEDVES;Minden mondatodban legalább kétszer megköszönsz valamit a többieknek.;
+jellemvonas;Kameleon;KIRÁLYI TÖBBES;Magadról mindig többes szám első személyben („Mi úgy gondoljuk...”) beszélsz.;
+jellemvonas;Kameleon;MEMÓRIAZAVAR;Minden mondat közepén elfelejted, mit akartál mondani, és gyorsan improvizálsz egy befejezést.;
+jellemvonas;Kameleon;REJTETT ÜZENET;Minden válaszod első szava egy olyan tárgy legyen, ami látható a szobában.;
+jellemvonas;Kameleon;TAPSOLÓ;Valahányszor valaki egyetért veled, lelkesen tapsolsz kettőt.;
