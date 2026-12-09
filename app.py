@@ -63,27 +63,22 @@ import glob
 
 import urllib.request
 
+import matplotlib
+
 def ensure_unicode_font():
-    # Hibás fájlok törlése
+    # Törli a korábbi hibás fájlokat, ha ott maradtak
     for bad_file in ["DejaVuSans.ttf", "DejaVuSans-Bold.ttf"]:
-        if os.path.exists(bad_file) and os.path.getsize(bad_file) < 100000:
+        if os.path.exists(bad_file):
             os.remove(bad_file)
 
-    # Megbízható CDN linkek
-    fonts = {
-        "DejaVuSans.ttf": "https://jsdelivr.net",
-        "DejaVuSans-Bold.ttf": "https://jsdelivr.net"
-    }
-
-    for fname, url in fonts.items():
-        if not os.path.exists(fname):
-            urllib.request.urlretrieve(url, fname)
+    mpl_font_dir = os.path.join(os.path.dirname(matplotlib.__file__), "mpl-data", "fonts", "ttf")
+    reg_path = os.path.join(mpl_font_dir, "DejaVuSans.ttf")
+    bold_path = os.path.join(mpl_font_dir, "DejaVuSans-Bold.ttf")
 
     if "DejaVuSans" not in pdfmetrics.getRegisteredFontNames():
-        pdfmetrics.registerFont(TTFont("DejaVuSans", "DejaVuSans.ttf"))
+        pdfmetrics.registerFont(TTFont("DejaVuSans", reg_path))
     if "DejaVuSans-Bold" not in pdfmetrics.getRegisteredFontNames():
-        pdfmetrics.registerFont(TTFont("DejaVuSans-Bold", "DejaVuSans-Bold.ttf"))
-
+        pdfmetrics.registerFont(TTFont("DejaVuSans-Bold", bold_path))
 
 
 def generate_cards_pdf(roles, topics, twists, rapids):
