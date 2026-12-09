@@ -239,7 +239,8 @@ if st.session_state.phase == "setup":
 
     st.session_state.max_rounds = st.slider(
         "Hány körös legyen a játék? (Ajánlott: mindenki 1x műsorvezető)",
-        min_value=2, max_value=10, value=player_count
+        min_value=2, max_value=10, value=player_count,
+        key="max_rounds_slider"
     )
 
     if len(set(current_players)) < player_count:
@@ -254,24 +255,6 @@ if st.session_state.phase == "setup":
         start_new_round()
         st.rerun()
 
-    st.write("**Játékosok:**", ", ".join(st.session_state.players))
-
-    if len(st.session_state.players) >= 4:
-        st.session_state.max_rounds = st.slider(
-            "Hány körös legyen a játék? (Ajánlott: mindenki 1x műsorvezető)",
-            min_value=2, max_value=10, value=len(st.session_state.players)
-        )
-        if len(roles_list) < len(st.session_state.players) + 1:
-            st.error("Túl kevés szerepkártya van az aktív pakliban! Pipálj be több paklit az oldalsávon.")
-        elif st.button("🚀 Játék indítása", type="primary", use_container_width=True):
-            st.session_state.scores = {p: 0 for p in st.session_state.players}
-            st.session_state.score_history = []
-            st.session_state.round_num = 1
-            start_new_round()
-            st.rerun()
-    else:
-        st.warning("Legalább 4 játékos szükséges!")
-elif st.session_state.phase == "reveal":
     actors = list(st.session_state.assignments.keys())
     st.info(f"🎙️ **{st.session_state.round_num} / {st.session_state.max_rounds}. kör** | Műsorvezető: **{st.session_state.host}**")
 
