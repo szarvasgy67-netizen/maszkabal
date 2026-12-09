@@ -6,7 +6,6 @@ szerep;Csaladi_Humor;Világhírű állatidomár, aki azt hiszi, a többi játék
 szerep;Csaladi_Humor;Ufó-kutató, aki meg van győződve róla, hogy a szobában mindenki földönkívüli álruhában
 szerep;Csaladi_Humor;Királyi fenség egy mesebeli országból, aki nem érti, miért nem hajol meg előtte senki
 szerep;Csaladi_Humor;Túlzóan lelkes tornatanár, aki minden válasz közben bemelegítő gyakorlatokat akar végeztetni
-szerep;Csaladi_Humor;Titkos lottónyertes, aki mindenáron szegénynek akar tűnni, miközben aranyrudakról beszél
 szerep;Csaladi_Humor;Mindent jobban tudó feltaláló, aki minden problémára egy abszurd, működésképtelen gépet ajánl
 szerep;Csaladi_Humor;Félénk szellem, aki megpróbál ijesztő lenni, de valójában mindentől megriad
 szerep;Szinhazi_Teadelutan;Előkelő angol arisztokrata, aki titokban a teáskanalakat akarja zsebre tenni
@@ -15,6 +14,18 @@ szerep;Szinhazi_Teadelutan;Nyugdíjas mesterdetektív, aki mindenki másról tit
 szerep;Szinhazi_Teadelutan;Világhírű cukrász, aki rosszul van a bolti süteményektől, de udvariasságból dicséri őket
 szerep;Szinhazi_Teadelutan;Híres hipnotizőr, aki azt hiszi, egyetlen csettintéssel mindenkit irányít az asztalnál
 szerep;Szinhazi_Teadelutan;Ünnepelt filmsztár, aki azt hiszi, mindenki autogramot és közös fotót akar tőle
+szerep;Halado_Ikertestver;Titkos lottónyertes milliárdos, aki mindenáron szegénynek és spórolósnak akar tűnni
+szerep;Halado_Ikertestver;Teljesen eladósodott nemes, aki mindenáron dúsgazdagnak és nagylelkűnek akar látszani
+szerep;Halado_Ikertestver;Időutazó a múltból (1700-as évek), aki próbálja leplezni, hogy semmit sem ért a mai világból
+szerep;Halado_Ikertestver;Időutazó a jövőből (3000-es évek), aki próbálja leplezni, hogy unalmasnak és régimódinak tartja a mát
+szerep;Halado_Ikertestver;Beépített titkos ügynök, aki azt hiszi, a szobában mindenki más is kém
+szerep;Halado_Ikertestver;Minden lében kanál pletykalap-újságíró, aki szaftos titkokat próbál kiszedni mindenkiből
+szerep;Halado_Ikertestver;Sötétségtől és vértől rettegő vámpír, aki próbál teljesen átlagos embernek tűnni
+szerep;Halado_Ikertestver;Teliholdtól félő vérfarkas, aki próbálja eltitkolni a szőrösödését és az állati ösztöneit
+szerep;Halado_Ikertestver;Hivatásos hazugságvizsgáló, aki minden apró részletre gyanakszik a többiek sztorijában
+szerep;Halado_Ikertestver;Kényszeres füllentő, aki még a saját nevéről és reggelijéről is kénytelen hazudni
+szerep;Halado_Ikertestver;Külföldi kém, aki tökéletesen beszél magyarul, de egyetlen magyar szólást sem ért
+szerep;Halado_Ikertestver;Amatőr színész, aki azt hiszi, ez az egész beszélgetés egy titkos válogató egy főszerepre
 tema;Csaladi_Humor;Hogyan élnél túl egy lakatlan szigeten csak azokkal a tárgyakkal, amik most a zsebedben vannak?
 tema;Csaladi_Humor;Ha holnap reggel te lennél az ország királya/királynője, mi lenne az első 3 vicces törvényed?
 tema;Csaladi_Humor;Mi volt a legabszurdabb kifogás, amivel valaha kimagyaráztál egy késést?
@@ -25,8 +36,10 @@ tema;Szinhazi_Teadelutan;Milyen titkos családi kincset rejtegetsz a padláson, 
 tema;Szinhazi_Teadelutan;Mi volt a legviccesebb baki, ami egy díszvacsorán vagy ünnepségen történt veled?
 tema;Szinhazi_Teadelutan;Ha ma este eltűnne a legszebb sütemény az asztalról, kit gyanúsítanál először és miért?
 tema;Szinhazi_Teadelutan;Milyen álnéven jelentkeznél be egy kastélyszállóba, ha álruhában utaznál?
-tema;Szinhazi_Teadelutan;Mi az a különleges tehetséged, amivel bármikor felléphetnél a cirkuszban?
-tema;Szinhazi_Teadelutan;Ha egyetlen tárgyat vihetnél magaddal egy időutazásra, mi lenne az és hova mennél?
+tema;Halado_Ikertestver;Mennyit fizettél a legutóbbi nagyobb vásárlásodért, és megérte-e az árát?
+tema;Halado_Ikertestver;Milyen szokásodról derülne ki azonnal, hogy kilóg a lóláb, ha egy hétig együtt laknánk?
+tema;Halado_Ikertestver;Mi az a hely vagy napszak, amit mindenáron elkerülsz, és miért?
+tema;Halado_Ikertestver;Ha most azonnal átvizsgálnák a táskádat vagy a zsebeidet, mit lenne a legnehezebb megmagyarázni?
 csavar;Beugro;VÁLTÓLÁZ: A műsorvezető bármikor tapsol egyet – ilyenkor az éppen beszélőnek azonnal az ellenkezőjét kell mondania annak, amit az előbb állított!
 csavar;Beugro;CSAK KÉRDÉSSEL: Minden egyes megszólalásodnak kérdő mondatnak kell lennie – aki kijelentő mondatot mond, kiesik ebből a körből!
 csavar;Beugro;ÉRZELMI HULLÁMVASÚT: A műsorvezető 15 másodpercenként bemond egy érzelmet (pl. rettegés, eufória, düh, zokogás), és azonnal abban a hangulatban kell folytatnod!
