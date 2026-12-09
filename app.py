@@ -215,18 +215,44 @@ if st.session_state.phase != "setup":
     render_scoreboard()
 
 if st.session_state.phase == "setup":
-    st.subheader("1. Játékosok (4–8 fő) és Körlimit")
-    new_player = st.text_input("Új játékos neve:", placeholder="Pl. Bence")
-    c1, c2 = st.columns([1, 2])
-    with c1:
-        if st.button("➕ Hozzáadás") and new_player.strip():
-            if new_player.strip() not in st.session_state.players:
-                st.session_state.players.append(new_player.strip())
-                st.rerun()
-    with c2:
-        if st.button("🗑️ Lista törlése"):
-            st.session_state.players = []
-            st.rerun()
+    st.subheader("1. Játékosszám és Nevek beállítása")
+    
+    player_count = st.radio(
+        "Hányan játszotok?",
+        options=[4, 5],
+        horizontal=True,
+        format_func=lambda x: f"👥 {x} fő ({x} körös játék)"
+    )
+
+    default_names = ["Anna", "Bence", "Csilla", "Dávid", "Eszter"]
+    current_players = []
+    cols = st.columns(player_count)
+    for i in range(player_count):
+        with cols[i]:
+            name = st.text_input(
+                f"{i + 1}. játékos:",
+                value=st.session_state.players[i] if i < len(st.session_state.players) else default_names[i],
+                key=f"player_name_{i}"
+            )
+            if name.strip():
+                current_players.append(name.strip())
+
+    st.session_state.max_rounds = st.slider(
+        "Hány körös legyen a játék? (Ajánlott: mindenki 1x műsorvezető)",
+        min_value=2, max_value=10, value=player_count
+    )
+
+    if len(set(current_players)) < player_count:
+        st.warning("Minden játékosnak adj meg egyedi nevet!")
+    elif len(roles_list) < player_count + 1:
+        st.error("Túl kevés szerepkártya van az aktív pakliban! Pipálj be több paklit az oldalsávon.")
+    elif st.button("🚀 Játék indítása", type="primary", use_container_width=True):
+        st.session_state.players = current_players
+        st.session_state.scores = {p: 0 for p in st.session_state.players}
+        st.session_state.score_history = []
+        st.session_state.round_num = 1
+        start_new_round()
+        st.rerun()
 
     st.write("**Játékosok:**", ", ".join(st.session_state.players))
 
