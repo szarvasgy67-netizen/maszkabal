@@ -1,34 +1,41 @@
 tipus;kategoria;szoveg
-szerep;Szinhazi_Teadelutan;Előkelő angol arisztokrata, aki titokban teljesen eladósodott, és a teáskanalakat akarja ellopni
-szerep;Szinhazi_Teadelutan;Külföldi operaénekes, aki egy szót sem ért magyarul, csak bólogat és drámaian sóhajtozik
-szerep;Szinhazi_Teadelutan;Nyugdíjas magánnyomozó, aki mindenki másról jegyzeteket készít a fejében
-szerep;Szinhazi_Teadelutan;Világhírű séf, aki rosszul van az asztalon lévő süteményektől, de udvariasságból dicséri őket
-szerep;Szinhazi_Teadelutan;Álruházi tolvaj, aki épp most szabadult, és próbál úriemberként viselkedni
-szerep;Szinhazi_Teadelutan;Minden lében kanál pletykalap-újságíró, aki szaftos botrányt keres a társaságban
-szerep;Szinhazi_Teadelutan;Híres hipnotizőr, aki meg van győződve róla, hogy mindenkit irányít az asztalnál
-szerep;Szinhazi_Teadelutan;Idősödő dívaként viselkedő színésznő, aki minden történetet magára terel
-szerep;Altalanos;Titkos lottónyertes, aki mindenáron szegénynek akar tűnni
-szerep;Altalanos;Időutazó a 18. századból, aki próbál modernnek látszani
-szerep;Altalanos;Hivatásos összeesküvés-elmélet gyártó (minden mögött a gyíkembereket látja)
-szerep;Altalanos;Túlzóan pozitív életmód-tanácsadó, aki minden tragédiában a jót keresi
-szerep;Altalanos;Mindent jobban tudó nyugdíjas szomszéd, aki mindenbe beleköt
-szerep;Felnott_Buli;Ex-párkapcsolati guru, aki már hatszor vált el, de mindenkinek tanácsot osztogat
-szerep;Felnott_Buli;Bártender, aki titokban minden vendég legsötétebb titkát ismeri
-szerep;Felnott_Buli;Beépített adóellenőr, aki a társaság vagyoni helyzetét puhatolja ki
-tema;Szinhazi_Teadelutan;Milyen családi örökséget vagy titkot rejtegetsz a padláson, amiről senki sem tud?
-tema;Szinhazi_Teadelutan;Mi volt a legbotrányosabb esemény, amin valaha díszvendégként vettél részt?
-tema;Szinhazi_Teadelutan;Ha ma este eltűnne egy értékes ékszer ebből a szobából, kit gyanúsítanál először és miért?
-tema;Szinhazi_Teadelutan;Milyen álnéven jelentkeznél be egy luxusszállodába, ha menekülnöd kellene?
-tema;Altalanos;Mi volt életed legkínosabb első randija, és hogyan menekültél el?
-tema;Altalanos;Ha holnap reggel te lennél az ország miniszterelnöke, mi lenne az első 3 törvényed?
-tema;Altalanos;Hogyan élnél túl egy zombiapokalipszist csak azokkal a tárgyakkal, amik most a zsebedben vannak?
-tema;Felnott_Buli;Mi volt a legnagyobb hazugság, amivel valaha kivágtad magad egy helyzetből?
-tema;Felnott_Buli;Milyen abszurd okból szakítanál valakivel 5 év kapcsolat után?
-csavar;Szinhazi_Teadelutan;ZONGORA-JELZÉS: A műsorvezető tapsol egyet, és mindenki azonnal cseréljen helyet a mellette ülővel!
-csavar;Szinhazi_Teadelutan;ELSZÓLÁS: A következő válaszodban véletlenül ki kell ejtened egy olyan szót, ami elárulja a foglalkozásodat!
-csavar;Szinhazi_Teadelutan;PROVOKÁCIÓ: Vádold meg a szemben ülőt azzal, hogy hazudik az előző történetében!
-csavar;Altalanos;Mostantól minden mondatodban szerepelnie kell egy állat nevének!
-csavar;Altalanos;Beszélj úgy 1 percig, mintha egy drámai szappanopera főszereplője lennél!
-csavar;Altalanos;Minden válaszodat egy kérdéssel kell kezdened!
-csavar;Felnott_Buli;Válts át suttogásba, mintha lehallgatnának titeket!
-csavar;Felnott_Buli;Bármit mond a műsorvezető, lelkesen helyeselj rá, mintha az lenne a világ legjobb ötlete!
+szerep;Csaladi_Humor;Kétbalkezes bűvész, akinek minden trükkje balul sül el, de úgy tesz, mintha pontosan így tervezte volna
+szerep;Csaladi_Humor;Időutazó a kőkorszakból, aki próbál modern embernek látszani, de minden kütyütől megijed
+szerep;Csaladi_Humor;Titkos szuperhős, aki megpróbálja eltitkolni a szupererejét, de néha véletlenül elszólja magát
+szerep;Csaladi_Humor;Világhírű állatidomár, aki azt hiszi, a többi játékos valójában idomított állat
+szerep;Csaladi_Humor;Ufó-kutató, aki meg van győződve róla, hogy a szobában mindenki földönkívüli álruhában
+szerep;Csaladi_Humor;Királyi fenség egy mesebeli országból, aki nem érti, miért nem hajol meg előtte senki
+szerep;Csaladi_Humor;Túlzóan lelkes tornatanár, aki minden válasz közben bemelegítő gyakorlatokat akar végeztetni
+szerep;Csaladi_Humor;Titkos lottónyertes, aki mindenáron szegénynek akar tűnni, miközben aranyrudakról beszél
+szerep;Csaladi_Humor;Mindent jobban tudó feltaláló, aki minden problémára egy abszurd, működésképtelen gépet ajánl
+szerep;Csaladi_Humor;Félénk szellem, aki megpróbál ijesztő lenni, de valójában mindentől megriad
+szerep;Szinhazi_Teadelutan;Előkelő angol arisztokrata, aki titokban a teáskanalakat akarja zsebre tenni
+szerep;Szinhazi_Teadelutan;Külföldi operaénekes, aki egy szót sem ért magyarul, csak drámaian bólogat és énekelve válaszol
+szerep;Szinhazi_Teadelutan;Nyugdíjas mesterdetektív, aki mindenki másról titkos jegyzeteket készít a fejében
+szerep;Szinhazi_Teadelutan;Világhírű cukrász, aki rosszul van a bolti süteményektől, de udvariasságból dicséri őket
+szerep;Szinhazi_Teadelutan;Híres hipnotizőr, aki azt hiszi, egyetlen csettintéssel mindenkit irányít az asztalnál
+szerep;Szinhazi_Teadelutan;Ünnepelt filmsztár, aki azt hiszi, mindenki autogramot és közös fotót akar tőle
+tema;Csaladi_Humor;Hogyan élnél túl egy lakatlan szigeten csak azokkal a tárgyakkal, amik most a zsebedben vannak?
+tema;Csaladi_Humor;Ha holnap reggel te lennél az ország királya/királynője, mi lenne az első 3 vicces törvényed?
+tema;Csaladi_Humor;Mi volt a legabszurdabb kifogás, amivel valaha kimagyaráztál egy késést?
+tema;Csaladi_Humor;Milyen szupererőt választanál, ha csak egy teljesen haszontalan képességet kaphatnál?
+tema;Csaladi_Humor;Ha nyitnál egy saját állatkertet vagy vidámparkot, mi lenne benne a fő attrakció?
+tema;Csaladi_Humor;Mit főznél egy királyi lakomára, ha csak olyan dolgokat használhatsz, amik most a konyhában vannak?
+tema;Szinhazi_Teadelutan;Milyen titkos családi kincset rejtegetsz a padláson, amiről senki sem tud?
+tema;Szinhazi_Teadelutan;Mi volt a legviccesebb baki, ami egy díszvacsorán vagy ünnepségen történt veled?
+tema;Szinhazi_Teadelutan;Ha ma este eltűnne a legszebb sütemény az asztalról, kit gyanúsítanál először és miért?
+tema;Szinhazi_Teadelutan;Milyen álnéven jelentkeznél be egy kastélyszállóba, ha álruhában utaznál?
+tema;Szinhazi_Teadelutan;Mi az a különleges tehetséged, amivel bármikor felléphetnél a cirkuszban?
+tema;Szinhazi_Teadelutan;Ha egyetlen tárgyat vihetnél magaddal egy időutazásra, mi lenne az és hova mennél?
+csavar;Beugro;VÁLTÓLÁZ: A műsorvezető bármikor tapsol egyet – ilyenkor az éppen beszélőnek azonnal az ellenkezőjét kell mondania annak, amit az előbb állított!
+csavar;Beugro;CSAK KÉRDÉSSEL: Minden egyes megszólalásodnak kérdő mondatnak kell lennie – aki kijelentő mondatot mond, kiesik ebből a körből!
+csavar;Beugro;ÉRZELMI HULLÁMVASÚT: A műsorvezető 15 másodpercenként bemond egy érzelmet (pl. rettegés, eufória, düh, zokogás), és azonnal abban a hangulatban kell folytatnod!
+csavar;Beugro;ÁBÉCÉ-LÁNC: A beszélgetésben minden új mondatnak az ábécé soron következő betűjével kell kezdődnie (A, B, C, D...)!
+csavar;Beugro;TÚLZÓ GESZTIKULÁLÁS: Egyik színésznek hátra kell tennie a kezét, és a mellette ülő dugja át a saját karjait a hóna alatt – ő gesztikulál helyette beszéd közben!
+csavar;Beugro;IDEGEN NYELVŰ SZINKRON: Az egyik színész halandzsa nyelven beszél, a mellette ülő pedig a saját karaktere stílusában „szinkrontolmácsolja” őt!
+csavar;Beugro;TILTOTT SZÓ: A műsorvezető kijelöl egy gyakori szót (pl. „én”, „nem”, „hogy”, „igen”) – aki kimondja, azonnal kap egy vicces büntetőfeladatot!
+csavar;Beugro;LASSÍTOTT FELVÉTEL: A műsorvezető „Lassítás!” felkiáltására mindenki extrém lassan mozog és mély, elnyújtott hangon beszél, amíg új jelet nem kap!
+csavar;Beugro;ÁLLATI ÖSZTÖN: Minden egyes mondatodba bele kell szőnöd egy állat nevét úgy, hogy az természetesnek tűnjön a sztoriban!
+csavar;Beugro;SZAPPANOPERA-DRÁMA: Bármilyen hétköznapi dolgot mond a másik, reagálj rá úgy, mintha most tudtad volna meg, hogy ő az eltitkolt ikertestvéred!
+csavar;Beugro;SUTTOGÓ ÖSSZEESKÜVÉS: Mostantól mindenki csak suttogva beszélhet, és úgy kell viselkednetek, mintha lehallgatnák a szobát!
+csavar;Beugro;KÖTELEZŐ BÓK: Minden válaszodat azzal kell kezdened, hogy megdicséred a tőled jobbra ülő játékos valamelyik ruhadarabját vagy frizuráját!
